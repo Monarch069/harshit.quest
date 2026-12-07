@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T20:37:06+00:00",
+  "generatedAt": "2026-12-07T21:19:03+00:00",
   "title": "Design System: harshit.quest",
   "extensions": {
     "colorMeta": {
@@ -150,7 +150,7 @@
       {
         "name": "dock",
         "value": "animation: dock linear both; animation-timeline: scroll(root); animation-range: 0 55svh; @keyframes dock { to { transform: scale(.6) } }; transform-origin: 0 100%",
-        "purpose": "The name board docks to half size from its bottom-left corner."
+        "purpose": "The name board docks to 0.6 scale from its bottom-left corner."
       },
       {
         "name": "hero-hold",
@@ -203,7 +203,7 @@
       },
       {
         "name": "page-columns",
-        "value": "64rem"
+        "value": "72rem"
       }
     ]
   },
