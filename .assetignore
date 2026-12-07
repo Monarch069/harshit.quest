@@ -3,3 +3,6 @@ worker.js
 wrangler.jsonc
 # CI checks the builder out here.
 builder/
+# Design notes for tooling, not pages.
+PRODUCT.md
+DESIGN.md

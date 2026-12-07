@@ -3,3 +3,5 @@
 /.remember
 .DS_Store
 /manifest.json
+/.impeccable/review/
+/.impeccable/hook.cache.json

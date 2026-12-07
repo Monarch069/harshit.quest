@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T19:29:29+00:00",
+  "title": "Design System: Harshit Joshi",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Warm Charcoal",
+        "canonical": "#131311",
+        "tonalRamp": [
+          "#272725",
+          "#454540",
+          "#63635a",
+          "#818174",
+          "#9c9c91",
+          "#b6b6af",
+          "#d3d3d0",
+          "#f3f3f2"
+        ]
+      },
+      "bg-2": {
+        "role": "neutral",
+        "displayName": "Bench",
+        "canonical": "#1c1c1a",
+        "tonalRamp": [
+          "#272725",
+          "#444441",
+          "#61615b",
+          "#7f7f76",
+          "#9a9a93",
+          "#b5b5b0",
+          "#d2d2d0",
+          "#f2f2f2"
+        ]
+      },
+      "bg-3": {
+        "role": "neutral",
+        "displayName": "Raised Bench",
+        "canonical": "#20201d",
+        "tonalRamp": [
+          "#272725",
+          "#454540",
+          "#62625a",
+          "#808075",
+          "#9b9b92",
+          "#b5b5b0",
+          "#d2d2d0",
+          "#f3f3f2"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Parchment",
+        "canonical": "#e5e2de",
+        "tonalRamp": [
+          "#292724",
+          "#48433d",
+          "#686055",
+          "#897c6c",
+          "#a2988b",
+          "#b9b3ac",
+          "#d4d2ce",
+          "#f3f2f2"
+        ]
+      },
+      "text-2": {
+        "role": "neutral",
+        "displayName": "Faded Parchment",
+        "canonical": "#d0c5b4",
+        "tonalRamp": [
+          "#2b2721",
+          "#4d4537",
+          "#71624c",
+          "#96805f",
+          "#ac9b81",
+          "#c0b5a5",
+          "#d8d2cb",
+          "#f4f3f1"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Ash",
+        "canonical": "#998f80",
+        "tonalRamp": [
+          "#292724",
+          "#47433d",
+          "#676056",
+          "#877d6d",
+          "#a1988c",
+          "#b9b4ac",
+          "#d4d2ce",
+          "#f3f2f2"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#4d4639",
+        "tonalRamp": [
+          "#2a2723",
+          "#49443b",
+          "#6a6252",
+          "#8c8069",
+          "#a49b89",
+          "#bbb5aa",
+          "#d5d2cd",
+          "#f3f3f1"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Lamp Gold",
+        "canonical": "#f2ce85",
+        "tonalRamp": [
+          "#382c14",
+          "#684f1c",
+          "#9f741e",
+          "#db9b1a",
+          "#e2b04b",
+          "#e1c284",
+          "#e8d9ba",
+          "#f7f4ee"
+        ]
+      },
+      "btn-hover": {
+        "role": "primary",
+        "displayName": "Lamp Gold Hover",
+        "canonical": "#ffedce",
+        "tonalRamp": [
+          "#3c2c10",
+          "#724f13",
+          "#ae730f",
+          "#f29a03",
+          "#f4af39",
+          "#edc278",
+          "#edd9b5",
+          "#f8f4ec"
+        ]
+      },
+      "on-btn": {
+        "role": "primary",
+        "displayName": "On Gold",
+        "canonical": "#402d00",
+        "tonalRamp": [
+          "#3c2f10",
+          "#725513",
+          "#ae7f0f",
+          "#f2ab03",
+          "#f4bc39",
+          "#edca78",
+          "#edddb5",
+          "#f8f5ec"
+        ]
+      },
+      "band": {
+        "role": "primary",
+        "displayName": "Gold Band",
+        "canonical": "#f2ce85",
+        "tonalRamp": [
+          "#382c14",
+          "#684f1c",
+          "#9f741e",
+          "#db9b1a",
+          "#e2b04b",
+          "#e1c284",
+          "#e8d9ba",
+          "#f7f4ee"
+        ]
+      },
+      "on-band": {
+        "role": "primary",
+        "displayName": "Band Ink",
+        "canonical": "#402d00",
+        "tonalRamp": [
+          "#3c2f10",
+          "#725513",
+          "#ae7f0f",
+          "#f2ab03",
+          "#f4bc39",
+          "#edca78",
+          "#edddb5",
+          "#f8f5ec"
+        ]
+      },
+      "code": {
+        "role": "neutral",
+        "displayName": "Pale Code Blue",
+        "canonical": "#e9efff",
+        "tonalRamp": [
+          "#101c3c",
+          "#132d72",
+          "#0f3aae",
+          "#0344f2",
+          "#396cf4",
+          "#7898ed",
+          "#b5c4ed",
+          "#ecf0f8"
+        ]
+      },
+      "bg-light": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f4f3ef",
+        "tonalRamp": [
+          "#2a2922",
+          "#4b483a",
+          "#6d6750",
+          "#918864",
+          "#a8a185",
+          "#bdb9a8",
+          "#d6d4cc",
+          "#f3f3f1"
+        ]
+      },
+      "bg-2-light": {
+        "role": "neutral",
+        "displayName": "Bench (light)",
+        "canonical": "#ecebe6",
+        "tonalRamp": [
+          "#292823",
+          "#49473c",
+          "#696653",
+          "#8b856a",
+          "#a39f8a",
+          "#bab8ab",
+          "#d5d4cd",
+          "#f3f3f1"
+        ]
+      },
+      "bg-3-light": {
+        "role": "neutral",
+        "displayName": "Raised Bench (light)",
+        "canonical": "#e5e3dc",
+        "tonalRamp": [
+          "#2a2823",
+          "#49463b",
+          "#6a6553",
+          "#8c8469",
+          "#a49e89",
+          "#bbb7aa",
+          "#d5d3cd",
+          "#f3f3f1"
+        ]
+      },
+      "text-light": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1e1b16",
+        "tonalRamp": [
+          "#2a2723",
+          "#4a443b",
+          "#6b6152",
+          "#8d7f68",
+          "#a59a88",
+          "#bbb5aa",
+          "#d5d2cd",
+          "#f3f2f1"
+        ]
+      },
+      "text-2-light": {
+        "role": "neutral",
+        "displayName": "Faded Parchment (light)",
+        "canonical": "#4d4639",
+        "tonalRamp": [
+          "#2a2723",
+          "#49443b",
+          "#6a6252",
+          "#8c8069",
+          "#a49b89",
+          "#bbb5aa",
+          "#d5d2cd",
+          "#f3f3f1"
+        ]
+      },
+      "muted-light": {
+        "role": "neutral",
+        "displayName": "Ash (light)",
+        "canonical": "#6b6152",
+        "tonalRamp": [
+          "#292723",
+          "#49443c",
+          "#696054",
+          "#8a7e6b",
+          "#a3998a",
+          "#bab4ab",
+          "#d5d2cd",
+          "#f3f2f1"
+        ]
+      },
+      "line-light": {
+        "role": "neutral",
+        "displayName": "Hairline (light)",
+        "canonical": "#d1cdc3",
+        "tonalRamp": [
+          "#292823",
+          "#49453c",
+          "#696354",
+          "#8a816b",
+          "#a39c8a",
+          "#bab6ab",
+          "#d5d3cd",
+          "#f3f3f1"
+        ]
+      },
+      "accent-light": {
+        "role": "primary",
+        "displayName": "Bronze",
+        "canonical": "#7a5900",
+        "tonalRamp": [
+          "#3c3010",
+          "#725813",
+          "#ae830f",
+          "#f2b103",
+          "#f4c139",
+          "#edcd78",
+          "#eddeb5",
+          "#f8f5ec"
+        ]
+      },
+      "btn-hover-light": {
+        "role": "primary",
+        "displayName": "Lamp Gold Hover (light)",
+        "canonical": "#5c4300",
+        "tonalRamp": [
+          "#3c3010",
+          "#725813",
+          "#ae830f",
+          "#f2b103",
+          "#f4c139",
+          "#edcd78",
+          "#eddeb5",
+          "#f8f5ec"
+        ]
+      },
+      "on-btn-light": {
+        "role": "primary",
+        "displayName": "On Gold (light)",
+        "canonical": "#fff8ee",
+        "tonalRamp": [
+          "#3c2a10",
+          "#724b13",
+          "#ae6c0f",
+          "#f28f03",
+          "#f4a739",
+          "#edbd78",
+          "#edd6b5",
+          "#f8f3ec"
+        ]
+      },
+      "code-light": {
+        "role": "neutral",
+        "displayName": "Pale Code Blue (light)",
+        "canonical": "#2c4a75",
+        "tonalRamp": [
+          "#1c2430",
+          "#2d3e58",
+          "#3a5882",
+          "#4471b1",
+          "#6c8fc1",
+          "#98aecd",
+          "#c4cfde",
+          "#f0f2f5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home h1 only, gold."
+      },
+      "display-page": {
+        "displayName": "Display Page",
+        "purpose": "Inner-page h1, gold."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "About statement; contact email at a slightly smaller clamp."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project row titles, education card title."
+      },
+      "title-page": {
+        "displayName": "Title Page",
+        "purpose": "Inner-page h2, sentence case."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hero intro and About body."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base text."
+      },
+      "body-page": {
+        "displayName": "Body Page",
+        "purpose": "Inner-page prose, 44rem measure."
+      },
+      "label": {
+        "displayName": "Mono Label",
+        "purpose": "Uppercase: header status, h2 over ruled lists, table heads, breadcrumb. Never an eyebrow."
+      },
+      "meta": {
+        "displayName": "Mono Meta",
+        "purpose": "Project dates; the covers caption uses the same face at 12/16."
+      }
+    },
+    "shadows": [
+      {
+        "name": "cover-drop",
+        "value": "0 22px 44px -18px rgb(0 0 0 / 70%)",
+        "purpose": "Under tilted covers only (dark)."
+      },
+      {
+        "name": "cover-drop-light",
+        "value": "0 22px 44px -20px rgb(64 45 0 / 35%)",
+        "purpose": "Under tilted covers only (light)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Cover settle, cover hover, arrow nudges."
+      },
+      {
+        "name": "settle",
+        "value": "1100ms var(--ease) backwards; delays 0/90/180ms",
+        "purpose": "The one authored motion: covers settle into their tilt on load. Off under reduced motion."
+      },
+      {
+        "name": "cover-hover",
+        "value": "transform 260ms var(--ease)",
+        "purpose": "Cover straightens to 0deg and scales 1.015."
+      },
+      {
+        "name": "arrow-nudge",
+        "value": "transform 200ms var(--ease)",
+        "purpose": "Right-arrow masks shift 2-3px on hover."
+      },
+      {
+        "name": "state",
+        "value": "150ms ease-out",
+        "purpose": "Link and pill colour, border and underline transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "table-nowrap",
+        "value": "40rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Pill",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one primary action per view, as an <a> (ssg strips <button>).",
+      "html": "<a class=\"ds-pill ds-pill-primary\" href=\"#contact\">Get in touch</a>",
+      "css": ":host{--bg:#131311;--bg-2:#1c1c1a;--bg-3:#20201d;--text:#e5e2de;--text-2:#d0c5b4;--muted:#998f80;--line:#4d4639;--accent:#f2ce85;--btn:#f2ce85;--btn-hover:#ffedce;--on-btn:#402d00;--band:#f2ce85;--on-band:#402d00;--sans:\"Commissioner\",ui-sans-serif,system-ui,sans-serif;--mono:\"Source Code Pro\",ui-monospace,Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--i-down:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 5v14M19 12l-7 7-7-7'/></svg>\");--i-right:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h14M12 5l7 7-7 7'/></svg>\");--i-left:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M19 12H5M12 19l-7-7 7-7'/></svg>\");--i-out:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 17 17 7M7 7h10v10'/></svg>\");}.ds-pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 24px;border:1px solid transparent;border-radius:999px;font:500 15px/24px var(--sans);text-decoration:none;transition:background-color 150ms ease-out,border-color 150ms ease-out,color 150ms ease-out;}.ds-pill:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}.ds-pill-primary{background:var(--btn);color:var(--on-btn);}.ds-pill-primary:hover{background:var(--btn-hover);}"
+    },
+    {
+      "name": "Ghost Pill",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action with a drawn down-arrow mask.",
+      "html": "<a class=\"ds-pill ds-pill-ghost\" href=\"#projects\">See projects</a>",
+      "css": ":host{--bg:#131311;--bg-2:#1c1c1a;--bg-3:#20201d;--text:#e5e2de;--text-2:#d0c5b4;--muted:#998f80;--line:#4d4639;--accent:#f2ce85;--btn:#f2ce85;--btn-hover:#ffedce;--on-btn:#402d00;--band:#f2ce85;--on-band:#402d00;--sans:\"Commissioner\",ui-sans-serif,system-ui,sans-serif;--mono:\"Source Code Pro\",ui-monospace,Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--i-down:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 5v14M19 12l-7 7-7-7'/></svg>\");--i-right:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h14M12 5l7 7-7 7'/></svg>\");--i-left:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M19 12H5M12 19l-7-7 7-7'/></svg>\");--i-out:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 17 17 7M7 7h10v10'/></svg>\");}.ds-pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 24px;border:1px solid transparent;border-radius:999px;font:500 15px/24px var(--sans);text-decoration:none;transition:background-color 150ms ease-out,border-color 150ms ease-out,color 150ms ease-out;}.ds-pill:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}.ds-pill-ghost{border-color:var(--line);color:var(--text);}.ds-pill-ghost:hover{border-color:var(--accent);color:var(--accent);}.ds-pill-ghost::after{content:\"\";width:1em;height:1em;background:currentColor;mask:var(--i-down) center/contain no-repeat;}"
+    },
+    {
+      "name": "Site Header",
+      "kind": "nav",
+      "description": "Mono status with gold dot, sans nav links in text-2.",
+      "html": "<header class=\"ds-head\"><p class=\"ds-status\"><span class=\"ds-dot\"></span>Open to internships</p><nav><a href=\"/\">Home</a><a href=\"/projects/\">Projects</a><a href=\"#contact\">Contact</a></nav></header>",
+      "css": ":host{--bg:#131311;--bg-2:#1c1c1a;--bg-3:#20201d;--text:#e5e2de;--text-2:#d0c5b4;--muted:#998f80;--line:#4d4639;--accent:#f2ce85;--btn:#f2ce85;--btn-hover:#ffedce;--on-btn:#402d00;--band:#f2ce85;--on-band:#402d00;--sans:\"Commissioner\",ui-sans-serif,system-ui,sans-serif;--mono:\"Source Code Pro\",ui-monospace,Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--i-down:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 5v14M19 12l-7 7-7-7'/></svg>\");--i-right:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h14M12 5l7 7-7 7'/></svg>\");--i-left:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M19 12H5M12 19l-7-7 7-7'/></svg>\");--i-out:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 17 17 7M7 7h10v10'/></svg>\");}.ds-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding:14px 24px;background:var(--bg);}.ds-status{display:inline-flex;align-items:center;gap:10px;margin:0;color:var(--text-2);font:500 12px/16px var(--mono);letter-spacing:.6px;text-transform:uppercase;}.ds-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);}.ds-head nav{display:flex;gap:24px;}.ds-head nav a{padding-block:10px;color:var(--text-2);font:400 15px/24px var(--sans);text-decoration:none;}.ds-head nav a:hover{color:var(--accent);}.ds-head nav a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}"
+    },
+    {
+      "name": "Project Cover",
+      "kind": "custom",
+      "refersTo": "cover-label",
+      "description": "Tilted schematic cover with label pill; straightens on hover, settles on load.",
+      "html": "<a class=\"ds-cover\" href=\"/projects/sera/\"><span class=\"ds-cover-art\"></span><span class=\"ds-cover-label\">Sera</span></a>",
+      "css": ":host{--bg:#131311;--bg-2:#1c1c1a;--bg-3:#20201d;--text:#e5e2de;--text-2:#d0c5b4;--muted:#998f80;--line:#4d4639;--accent:#f2ce85;--btn:#f2ce85;--btn-hover:#ffedce;--on-btn:#402d00;--band:#f2ce85;--on-band:#402d00;--sans:\"Commissioner\",ui-sans-serif,system-ui,sans-serif;--mono:\"Source Code Pro\",ui-monospace,Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--i-down:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 5v14M19 12l-7 7-7-7'/></svg>\");--i-right:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h14M12 5l7 7-7 7'/></svg>\");--i-left:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M19 12H5M12 19l-7-7 7-7'/></svg>\");--i-out:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 17 17 7M7 7h10v10'/></svg>\");}.ds-cover{position:relative;display:block;width:280px;border-radius:12px;box-shadow:0 22px 44px -18px rgb(0 0 0 / 70%);color:#e5e2de;text-decoration:none;transform:rotate(-3deg);transition:transform 260ms var(--ease);}.ds-cover:hover,.ds-cover:focus-visible{transform:rotate(0deg) scale(1.015);outline:2px solid var(--accent);outline-offset:3px;}.ds-cover-art{display:block;aspect-ratio:4/3;border:1px solid #4d4639;border-radius:12px;background:#1c1c1a;}.ds-cover-label{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;background:rgb(19 19 17 / 88%);font:500 13px/18px var(--sans);}.ds-cover-label::after{content:\"\";width:12px;height:12px;background:currentColor;mask:var(--i-right) center/contain no-repeat;transition:transform 200ms var(--ease);}.ds-cover:hover .ds-cover-label::after{transform:translateX(2px);}@media (prefers-reduced-motion:no-preference){.ds-cover{animation:ds-settle 1100ms var(--ease) backwards;}}@keyframes ds-settle{from{transform:translateY(36px) rotate(0deg);}}"
+    },
+    {
+      "name": "Ruled Project Row",
+      "kind": "card",
+      "description": "Two-line ruled row: gold title with arrow mask, method line, mono date.",
+      "html": "<section class=\"ds-work\"><h2 class=\"ds-label\">Projects</h2><ul class=\"ds-rows\"><li><h3><a href=\"/projects/sera/\">Sera</a></h3><p>Causal Hold/Long/Short prediction on second-level market data.</p><p class=\"ds-meta\">Sep – Oct 2026</p></li></ul></section>",
+      "css": ":host{--bg:#131311;--bg-2:#1c1c1a;--bg-3:#20201d;--text:#e5e2de;--text-2:#d0c5b4;--muted:#998f80;--line:#4d4639;--accent:#f2ce85;--btn:#f2ce85;--btn-hover:#ffedce;--on-btn:#402d00;--band:#f2ce85;--on-band:#402d00;--sans:\"Commissioner\",ui-sans-serif,system-ui,sans-serif;--mono:\"Source Code Pro\",ui-monospace,Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--i-down:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 5v14M19 12l-7 7-7-7'/></svg>\");--i-right:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h14M12 5l7 7-7 7'/></svg>\");--i-left:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M19 12H5M12 19l-7-7 7-7'/></svg>\");--i-out:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 17 17 7M7 7h10v10'/></svg>\");}.ds-work{background:var(--bg);padding:24px;font:400 15px/24px var(--sans);}.ds-label{margin:0 0 32px;color:var(--text-2);font:500 12px/16px var(--mono);letter-spacing:.6px;text-transform:uppercase;}.ds-rows{margin:0;padding:0;list-style:none;border-top:1px solid var(--line);}.ds-rows li{display:grid;gap:8px 32px;padding-block:32px;border-bottom:1px solid var(--line);}.ds-rows li>*{margin:0;}.ds-rows h3{font:500 28px/34px var(--sans);letter-spacing:-.4px;}.ds-rows h3 a{color:var(--accent);text-decoration:none;}.ds-rows h3 a::after{content:\"\";display:inline-block;width:.62em;height:.62em;margin-left:.3em;background:currentColor;mask:var(--i-right) center/contain no-repeat;transition:transform 200ms var(--ease);}.ds-rows h3 a:hover{text-decoration:underline;}.ds-rows h3 a:hover::after{transform:translateX(3px);}.ds-rows h3 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}.ds-rows p{color:var(--text-2);max-width:60ch;}.ds-rows .ds-meta{color:var(--muted);font:400 13px/20px var(--mono);letter-spacing:.2px;}"
+    },
+    {
+      "name": "Education Card",
+      "kind": "card",
+      "refersTo": "edu-card",
+      "description": "The one flat card: raised bench tone, hairline border, 4px radius.",
+      "html": "<div class=\"ds-edu\"><h3>Indian Institute of Technology Jammu</h3><p>Jammu, India</p><p><em>B.Tech in Mathematics and Computing</em> · Aug 2026 – May 2030</p></div>",
+      "css": ":host{--bg:#131311;--bg-2:#1c1c1a;--bg-3:#20201d;--text:#e5e2de;--text-2:#d0c5b4;--muted:#998f80;--line:#4d4639;--accent:#f2ce85;--btn:#f2ce85;--btn-hover:#ffedce;--on-btn:#402d00;--band:#f2ce85;--on-band:#402d00;--sans:\"Commissioner\",ui-sans-serif,system-ui,sans-serif;--mono:\"Source Code Pro\",ui-monospace,Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--i-down:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 5v14M19 12l-7 7-7-7'/></svg>\");--i-right:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h14M12 5l7 7-7 7'/></svg>\");--i-left:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M19 12H5M12 19l-7-7 7-7'/></svg>\");--i-out:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 17 17 7M7 7h10v10'/></svg>\");}.ds-edu{padding:32px;border:1px solid var(--line);border-radius:4px;background:var(--bg-3);font:400 15px/24px var(--sans);}.ds-edu h3{margin:0 0 4px;color:var(--accent);font:500 28px/34px var(--sans);letter-spacing:-.4px;}.ds-edu p{margin:0;color:var(--text-2);}.ds-edu p+p{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);}.ds-edu em{color:var(--text);font-style:normal;font-weight:500;}"
+    },
+    {
+      "name": "Contact Band",
+      "kind": "custom",
+      "refersTo": "contact-band",
+      "description": "Full-bleed gold band on every page; theme-invariant; focus ring in on-band.",
+      "html": "<section class=\"ds-band\"><p><a class=\"ds-band-mail\" href=\"mailto:harshit@harshit.quest\">harshit@harshit.quest</a></p><ul><li><a href=\"https://www.linkedin.com/in/monarch069\">LinkedIn</a></li><li><a href=\"https://github.com/Monarch069\">GitHub</a></li></ul></section>",
+      "css": ":host{--bg:#131311;--bg-2:#1c1c1a;--bg-3:#20201d;--text:#e5e2de;--text-2:#d0c5b4;--muted:#998f80;--line:#4d4639;--accent:#f2ce85;--btn:#f2ce85;--btn-hover:#ffedce;--on-btn:#402d00;--band:#f2ce85;--on-band:#402d00;--sans:\"Commissioner\",ui-sans-serif,system-ui,sans-serif;--mono:\"Source Code Pro\",ui-monospace,Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--i-down:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 5v14M19 12l-7 7-7-7'/></svg>\");--i-right:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h14M12 5l7 7-7 7'/></svg>\");--i-left:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M19 12H5M12 19l-7-7 7-7'/></svg>\");--i-out:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 17 17 7M7 7h10v10'/></svg>\");}.ds-band{display:flex;flex-direction:column;align-items:center;gap:24px;padding:64px 24px;background:var(--band);color:var(--on-band);text-align:center;font:400 15px/24px var(--sans);}.ds-band>*{margin:0;}.ds-band a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:.2em;}.ds-band a:focus-visible{outline:2px solid var(--on-band);outline-offset:3px;border-radius:4px;}.ds-band-mail{font-size:clamp(1.6rem,1rem + 2.6vw,2.5rem);font-weight:500;line-height:1.15;letter-spacing:-.02em;}.ds-band ul{display:flex;gap:32px;padding:0;list-style:none;}.ds-band li a{padding-block:10px;font-weight:500;text-decoration:none;}.ds-band li a:hover{text-decoration:underline;}.ds-band li a::after{content:\"\";display:inline-block;width:.7em;height:.7em;margin-left:.2em;background:currentColor;mask:var(--i-out) center/contain no-repeat;opacity:.7;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Lit Workbench",
+    "overview": "A dark, warm workroom where one gold lamp lights the work. The ground is warm charcoal, the type is a single humanist sans, and gold marks the few things that matter: the name, the project titles, the primary action, and a full-bleed contact band at the foot of every page. The work presents itself as schematic covers of each project's mechanism, tilted on the bench like drawings. It is never shown as screenshots or as a grid of skill badges.\n\nThe layout is calm and ruled. Content sits in one 72rem frame. Sections are separated by hairlines, and lists are ruled two-line rows (title left, method and date right) instead of cards. Depth is almost absent. Only the covers cast a shadow, because they are the only objects on the bench. Everything else is flat, separated by tone (`bg` to `bg-3`) and by hairlines in `line`.\n\nThe design comes from the user's Stitch export. The build keeps its palette, type pairing, radius and spacing scales. It replaces the export's icon font, CDN fonts and status kicker with self-hosted fonts, drawn mask icons and a plain status line. Dark is the default theme. A paper-and-bronze light variant follows `prefers-color-scheme`. There is no JavaScript.",
+    "keyCharacteristics": [
+      "Warm charcoal ground, gold as the single accent, with a bronze light variant.",
+      "Commissioner for everything readable. Source Code Pro only for labels, dates and captions.",
+      "Pill actions, ruled rows and hairline section breaks. Cards are rare.",
+      "Tilted schematic covers carry the only shadow and the only authored motion.",
+      "Every text pair is at least 4.5:1 in both themes."
+    ],
+    "rules": [
+      {
+        "name": "The One Lamp Rule",
+        "body": "Gold is the only hue. Neutrals stay warm. The only other tones are the code blue and the hues drawn inside the covers.",
+        "section": "colors"
+      },
+      {
+        "name": "The Covers Stay Dark Rule",
+        "body": "Cover art, cover borders and the label pills on covers keep their dark values in both themes. In light mode they read as dark plates on paper. Do not theme the covers.",
+        "section": "colors"
+      },
+      {
+        "name": "The Measured Pair Rule",
+        "body": "Any new text and ground pair must reach 4.5:1 in both themes before it ships. The existing floor is 4.73:1.",
+        "section": "colors"
+      },
+      {
+        "name": "The Headings Not Kickers Rule",
+        "body": "A mono label may name a ruled list it sits directly above, or carry metadata (status, table heads, breadcrumb, dates). It never sits above a heading as an eyebrow. Sections whose content leads on its own (About, Contact) keep their h2 visually hidden for the outline and anchors.",
+        "section": "typography"
+      },
+      {
+        "name": "The Balanced Wrap Rule",
+        "body": "h1 to h3 use `text-wrap: balance`. Paragraphs, list items and definitions use `text-wrap: pretty`.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Object Rule",
+        "body": "Only covers lift. Cards, pills, the band and callouts are flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep page content as Markdown inside HTML wrappers. Every page also ships as `.md` and `.txt`.",
+      "**Do** draw new icons as stroked 24×24 SVG data URIs in a `--i-*` custom property, painted through `mask` with `currentColor`.",
+      "**Do** separate sections with a single `line` hairline and list items with ruled rows.",
+      "**Do** use gold for the one or two things per region that are the point: a name, a title, the primary action.",
+      "**Do** check every new text pair at 4.5:1 or better in both dark and light.",
+      "**Do** put any new motion under `prefers-reduced-motion: no-preference` and use `var(--ease)`.",
+      "**Do** keep cover art text-free, schematic and captioned as illustration."
+    ],
+    "donts": [
+      "**Don't** use inline `<svg>`, `<script>`, `<button>` or `style=\"\"` in pages or templates. ssg strips them, and only `skeleton.html` is trusted.",
+      "**Don't** add JavaScript.",
+      "**Don't** put a mono label above a heading as an eyebrow or kicker.",
+      "**Don't** use icon fonts or glyph characters as icons.",
+      "**Don't** add shadows to anything but covers.",
+      "**Don't** theme the covers or the contact band to the light palette.",
+      "**Don't** load fonts from a CDN. Both faces are self-hosted and declared in `skeleton.html`.",
+      "**Don't** present covers as data, screenshots or photographs.",
+      "**Don't** fabricate quotes, endorsements, testimonials or metrics."
+    ]
+  }
+}
