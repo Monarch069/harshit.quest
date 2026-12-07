@@ -6,3 +6,5 @@ builder/
 # Design notes for tooling, not pages.
 PRODUCT.md
 DESIGN.md
+# Photo provenance sidecars (impeccable embed-prompt), not site content.
+assets/photos/*.json

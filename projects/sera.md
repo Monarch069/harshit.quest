@@ -2,6 +2,9 @@
 description: "Sera: causal Hold/Long/Short prediction on second-level market data with Kalman, CUSUM and time-encoding features and an XGBoost classifier."
 series_title: "Projects"
 post_title: "Sera"
+photo: "/assets/photos/bombay-stock-exchange.webp"
+photo_alt: "The Bombay Stock Exchange building on Dalal Street, Mumbai"
+photo_caption: 'The Bombay Stock Exchange, Mumbai. Sera worked on anonymised second-level data, not BSE data. Photo: <a href="https://commons.wikimedia.org/w/index.php?curid=168270506">Jishnu12684</a>, CC0, cropped.'
 ---
 {{extend "pages/post"}}
 

@@ -6,4 +6,6 @@ crumb_url: "/projects/"
 ---
 {{extend "base"}}
 
+{{if photo}}<figure class="page-photo"><img src="{{photo}}" alt="{{photo_alt}}" width="960" height="1200"><figcaption>{{photo_caption}}</figcaption></figure>{{end}}
+
 {{content}}

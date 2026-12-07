@@ -2,6 +2,9 @@
 description: "EcoCell: an electrostatic precipitator air cleaner in a slide-out cassette for small factories, designed and prototyped at IIT Jammu."
 series_title: "Projects"
 post_title: "EcoCell Air Cleaner"
+photo: "/assets/photos/precipitator-gdansk.webp"
+photo_alt: "An industrial electrostatic precipitator at a waste incineration plant in Gdańsk"
+photo_caption: 'An industrial electrostatic precipitator in Gdańsk, the principle EcoCell packs into a cassette. Photo: <a href="https://commons.wikimedia.org/wiki/File:Electrostatic_precipitator_in_Gdansk.jpg">LukaszKatlewa</a>, CC BY-SA 3.0, cropped.'
 ---
 {{extend "pages/post"}}
 

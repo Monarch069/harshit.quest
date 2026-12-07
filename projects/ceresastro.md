@@ -2,6 +2,9 @@
 description: "CeresAstro: statistical detection of solar X-ray bursts in Chandrayaan-2 XSM light curves, with a precision/recall evaluation."
 series_title: "Projects"
 post_title: "CeresAstro"
+photo: "/assets/photos/sun-sdo-131.webp"
+photo_alt: "A solar flare imaged by NASA's Solar Dynamics Observatory in the 131 ångström channel"
+photo_caption: 'An X3.2 flare on 14 May 2013, seen by NASA''s SDO at 131 Å. Not XSM data. Photo: <a href="https://commons.wikimedia.org/wiki/File:X3.2_Solar_flare_on_2013-05-14_at_four_wavelengths.jpg">NASA/SDO</a>, public domain, cropped.'
 ---
 {{extend "pages/post"}}
 

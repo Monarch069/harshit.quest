@@ -1,297 +1,274 @@
 ---
-name: Harshit Joshi
-description: Personal site of a Mathematics and Computing student. Warm charcoal and gold, with each project shown through its method.
+name: harshit.quest
+description: A railway station named Harshit Joshi. Yellow name board, printed timetable, destination posters, enquiry ticket. Light only.
 colors:
-  bg: "#131311"
-  bg-2: "#1c1c1a"
-  bg-3: "#20201d"
-  text: "#e5e2de"
-  text-2: "#d0c5b4"
-  muted: "#998f80"
-  line: "#4d4639"
-  accent: "#f2ce85"
-  btn-hover: "#ffedce"
-  on-btn: "#402d00"
-  band: "#f2ce85"
-  on-band: "#402d00"
-  code: "#e9efff"
-  bg-light: "#f4f3ef"
-  bg-2-light: "#ecebe6"
-  bg-3-light: "#e5e3dc"
-  text-light: "#1e1b16"
-  text-2-light: "#4d4639"
-  muted-light: "#6b6152"
-  line-light: "#d1cdc3"
-  accent-light: "#7a5900"
-  btn-hover-light: "#5c4300"
-  on-btn-light: "#fff8ee"
-  code-light: "#2c4a75"
+  paper: "#f2f2ef"
+  ink: "#141414"
+  muted: "#4a4843"
+  sign: "#ffd100"
+  platform: "#d9d6ce"
+  red: "#c21d17"
+  on-red: "#ffffff"
 typography:
   display:
-    fontFamily: "Commissioner, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(2.5rem, 1.6rem + 3.8vw, 4rem)"
-    fontWeight: 600
-    lineHeight: 1.06
-    letterSpacing: "-0.024em"
-  display-page:
-    fontFamily: "Commissioner, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(2.25rem, 1.6rem + 2.4vw, 3.25rem)"
-    fontWeight: 600
-    lineHeight: 1.08
-    letterSpacing: "-0.022em"
-  headline:
-    fontFamily: "Commissioner, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(1.75rem, 1.2rem + 1.7vw, 2.5rem)"
-    fontWeight: 500
-    lineHeight: 1.16
+    fontFamily: "Archivo, Mukta, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(52px, 2rem + 6.4vw, 132px)"
+    fontWeight: 800
+    lineHeight: 0.92
     letterSpacing: "-0.02em"
+    fontVariation: "'wdth' 112"
+  headline:
+    fontFamily: "Archivo, Mukta, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(34px, 1.6rem + 2.4vw, 56px)"
+    fontWeight: 800
+    lineHeight: 1
+    letterSpacing: "-0.015em"
+    fontVariation: "'wdth' 112"
+  devanagari:
+    fontFamily: "Mukta, Archivo, sans-serif"
+    fontSize: "clamp(34px, 1.6rem + 2.4vw, 56px)"
+    fontWeight: 700
+    lineHeight: 1.15
   title:
-    fontFamily: "Commissioner, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "28px"
+    fontFamily: "Archivo, Mukta, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(21px, 1.3rem + .4vw, 26px)"
+    fontWeight: 800
+    lineHeight: 1.15
+    fontVariation: "'wdth' 108"
+  lead:
+    fontFamily: "Archivo, Mukta, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(21px, 1.3rem + .4vw, 26px)"
     fontWeight: 500
-    lineHeight: "34px"
-    letterSpacing: "-0.4px"
-  title-page:
-    fontFamily: "Commissioner, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "24px"
-    fontWeight: 500
-    lineHeight: "30px"
-    letterSpacing: "-0.3px"
-  lede:
-    fontFamily: "Commissioner, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "20px"
-    fontWeight: 400
-    lineHeight: "30px"
+    lineHeight: 1.3
   body:
-    fontFamily: "Commissioner, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "15px"
+    fontFamily: "Archivo, Mukta, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "18px"
     fontWeight: 400
-    lineHeight: "24px"
-  body-page:
-    fontFamily: "Commissioner, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "17px"
-    fontWeight: 400
-    lineHeight: "28px"
+    lineHeight: 1.55
+    fontFeature: "tnum"
   label:
-    fontFamily: "Source Code Pro, ui-monospace, Menlo, monospace"
-    fontSize: "12px"
-    fontWeight: 500
-    lineHeight: "16px"
-    letterSpacing: "0.6px"
-  meta:
-    fontFamily: "Source Code Pro, ui-monospace, Menlo, monospace"
-    fontSize: "13px"
-    fontWeight: 400
-    lineHeight: "20px"
-    letterSpacing: "0.2px"
+    fontFamily: "Archivo, Mukta, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "14px"
+    fontWeight: 600
+    lineHeight: 1.45
 rounded:
-  sm: "4px"
-  DEFAULT: "8px"
-  md: "12px"
-  full: "999px"
+  none: "0px"
 spacing:
-  xs: "4px"
-  sm: "8px"
-  md: "16px"
-  lg: "24px"
-  xl: "32px"
-  2xl: "48px"
-  3xl: "64px"
-  section: "96px"
+  margin: "clamp(16px, 3vw, 40px)"
+  section: "clamp(80px, 10vw, 150px)"
+  bar: "60px"
+  bar-narrow: "108px"
 components:
   button-primary:
-    backgroundColor: "{colors.accent}"
-    textColor: "{colors.on-btn}"
-    rounded: "{rounded.full}"
-    padding: "10px 24px"
-    height: "44px"
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.sign}"
+    rounded: "{rounded.none}"
+    padding: "14px 26px"
   button-primary-hover:
-    backgroundColor: "{colors.btn-hover}"
-  button-ghost:
-    textColor: "{colors.text}"
-    rounded: "{rounded.full}"
-    padding: "10px 24px"
-    height: "44px"
-  cover-label:
-    textColor: "{colors.text}"
-    rounded: "{rounded.full}"
-    padding: "5px 12px"
-  edu-card:
-    backgroundColor: "{colors.bg-3}"
-    rounded: "{rounded.sm}"
-    padding: "32px"
-  callout:
-    backgroundColor: "{colors.bg-2}"
-    rounded: "{rounded.DEFAULT}"
-    padding: "16px 20px"
-  contact-band:
-    backgroundColor: "{colors.band}"
-    textColor: "{colors.on-band}"
-    padding: "64px 24px"
-  code-inline:
-    backgroundColor: "{colors.bg-3}"
-    textColor: "{colors.code}"
-    rounded: "{rounded.sm}"
+    backgroundColor: "{colors.muted}"
+    textColor: "{colors.sign}"
+  header-bar:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    padding: "6px clamp(16px, 3vw, 40px)"
+  name-board:
+    backgroundColor: "{colors.sign}"
+    textColor: "{colors.ink}"
+    typography: "{typography.display}"
+    rounded: "{rounded.none}"
+    padding: "clamp(30px, 3.8vw, 60px) clamp(30px, 4vw, 64px)"
+  live-strip:
+    backgroundColor: "{colors.red}"
+    textColor: "{colors.on-red}"
+    typography: "{typography.label}"
+    padding: "10px 16px"
+  timetable-sheet:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.none}"
+    padding: "clamp(36px, 5vw, 72px) clamp(20px, 5vw, 64px)"
+    width: "1000px"
+  poster-strip-sign:
+    backgroundColor: "{colors.sign}"
+    textColor: "{colors.ink}"
+    padding: "18px 16px"
+  poster-strip-ink:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.paper}"
+    padding: "18px 16px"
+  poster-strip-platform:
+    backgroundColor: "{colors.platform}"
+    textColor: "{colors.ink}"
+    padding: "18px 16px"
+  letter:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    padding: "clamp(40px, 6vw, 72px) clamp(24px, 5vw, 64px)"
+    width: "680px"
+  enquiry-ticket:
+    backgroundColor: "{colors.sign}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.none}"
+    padding: "clamp(36px, 5vw, 64px) clamp(20px, 5vw, 64px)"
+    width: "1000px"
+  quote-block:
+    backgroundColor: "{colors.platform}"
+    textColor: "{colors.ink}"
+    padding: "20px 24px"
 ---
 
-# Design System: Harshit Joshi
+# Design System: harshit.quest
 
 ## Overview
 
-**Creative North Star: "The Lit Workbench"**
+**Creative North Star: "The Station"**
 
-A dark, warm workroom where one gold lamp lights the work. The ground is warm charcoal, the type is a single humanist sans, and gold marks the few things that matter: the name, the project titles, the primary action, and a full-bleed contact band at the foot of every page. The work presents itself as schematic covers of each project's mechanism, tilted on the bench like drawings. It is never shown as screenshots or as a grid of skill badges.
+The site is a railway station named Harshit Joshi. The visitor steps off at a yellow Indian Railways name board, reads a printed timetable on the platform, passes destination posters, picks up a letter, and ends at the enquiry counter's ticket. Every section is one piece of a station's printed and painted material, built as a filled shape with real edges on a light ground. Nothing is a generic card.
 
-The layout is calm and ruled. Content sits in one 72rem frame. Sections are separated by hairlines, and lists are ruled two-line rows (title left, method and date right) instead of cards. Depth is almost absent. Only the covers cast a shadow, because they are the only objects on the bench. Everything else is flat, separated by tone (`bg` to `bg-3`) and by hairlines in `line`.
+The world is light only. The ground is timetable paper and the text is black ink. Concrete fields set the printed sheets apart. Sign yellow is the one loud colour, and it marks the things a station paints: the name board, the posters and the ticket. Railway red appears on exactly one element, the live strip. Type is one variable grotesque, Archivo, pushed wide and heavy for signage and kept plain for reading. Devanagari in Mukta stands above the Latin name, as it does on the real boards. The photographs are real places from open collections, credited on the page, and captioned for what they actually show.
 
-The design comes from the user's Stitch export. The build keeps its palette, type pairing, radius and spacing scales. It replaces the export's icon font, CDN fonts and status kicker with self-hosted fonts, drawn mask icons and a plain status line. Dark is the default theme. A paper-and-bronze light variant follows `prefers-color-scheme`. There is no JavaScript.
+The user rejected the previous dark charcoal and gold build, and named its "dark + gold colours" and its "template / AI look". Neither returns in any form.
 
 **Key Characteristics:**
-- Warm charcoal ground, gold as the single accent, with a bronze light variant.
-- Commissioner for everything readable. Source Code Pro only for labels, dates and captions.
-- Pill actions, ruled rows and hairline section breaks. Cards are rare.
-- Tilted schematic covers carry the only shadow and the only authored motion.
-- Every text pair is at least 4.5:1 in both themes.
+- Light only: paper ground, ink text, no dark theme and no dark sections other than one ink poster strip.
+- Sign yellow carries the identity. Red marks the live strip and nothing else.
+- Signage is uppercase, wide (112%) and heavy (800). Reading text is sentence case at 18px.
+- Square corners, no shadows, no gradients. Depth comes from paper laid on concrete or photographs.
+- Real photographs only, credited, with honest captions.
+- Scroll-driven motion that degrades to a static, complete page.
 
 ## Colors
 
-The palette is warm and low-chroma: charcoal and parchment neutrals, with one saturated gold that turns bronze on paper.
+A two-colour print job (ink and sign yellow) on paper and concrete, with one red signal.
 
 ### Primary
-- **Lamp Gold** (`accent`): the name (h1), project titles, skills terms, links, the focus ring, selection, the status dot, list markers and the primary pill. On charcoal it measures 12.35:1.
-- **Bronze** (`accent-light`): Lamp Gold's light-theme replacement in every role. The lowest pair is 5.02:1, on `bg-3-light`.
-- **Gold Band** (`band` / `on-band`): the contact band's fill and ink. These values are **theme-invariant**: the band stays gold with deep brown ink (8.75:1) in both themes. Keep `band` as its own token even though its value matches the dark `accent`.
+- **Name-board Yellow** (sign): the station name board, the inner-page title boards, the first destination poster strip, the enquiry ticket, the ink button's lettering, text selection and the browser theme colour. Ink sits on it at 12.6:1.
+
+### Secondary
+- **Railway Red** (red): only the live strip ("Open to internships · Jammu <time>"), with white text at 6.0:1. A computed-style sweep of the build finds it on exactly one element per page.
+- **Strip White** (on-red): text on the red strip only. It is not a surface and not a substitute for paper.
 
 ### Neutral
-- **Warm Charcoal** (`bg`) / **Paper** (`bg-light`): page ground.
-- **Bench** (`bg-2`) / (`bg-2-light`): blockquote callouts. In dark it is also the cover fill.
-- **Raised Bench** (`bg-3`) / (`bg-3-light`): the education card and inline code.
-- **Parchment** (`text`) / **Ink** (`text-light`): headings, emphasis and the primary voice.
-- **Faded Parchment** (`text-2`) / (`text-2-light`): body copy, nav, the lede and descriptions.
-- **Ash** (`muted`) / (`muted-light`): dates, captions, the breadcrumb, table heads and inner-page subtitles. The lowest pair in the system is `muted-light` on `bg-3-light`, at 4.73:1.
-- **Hairline** (`line`) / (`line-light`): every rule, border and divider.
-- **Pale Code Blue** (`code`) / (`code-light`): inline code text only.
+- **Timetable Paper** (paper): the page ground, the header bar, the timetable sheet, the letter, the ink poster strip's lettering and the ticket's perforation dots.
+- **Station Ink** (ink): all text, the board's inset frame, the timetable head rule, the button fill, the focus ring and the second poster strip. It reads at 16.4:1 on paper and 12.7:1 on platform.
+- **Worn Ink** (muted): secondary text such as standfirsts, table heads, captions and photo credits, at 8.1:1 on paper and 6.3:1 on platform. It is also the button hover fill, where sign yellow reads on it at 6.25:1.
+- **Platform Concrete** (platform): the field under the timetable sheet, the third poster strip, blockquotes, inline code and the 1px row rules in tables.
 
 ### Named Rules
-**The One Lamp Rule.** Gold is the only hue. Neutrals stay warm. The only other tones are the code blue and the hues drawn inside the covers.
+**The One Signal Rule.** Red marks the live strip and nothing else: no red hovers, links, headings or icons. If a second red element appears, one of them is wrong.
 
-**The Covers Stay Dark Rule.** Cover art, cover borders and the label pills on covers keep their dark values in both themes. In light mode they read as dark plates on paper. Do not theme the covers.
+**The No Red On Yellow Rule.** Red text on sign yellow reads at only 4.13:1. Never set red on yellow, and never put the live strip on a yellow board.
 
-**The Measured Pair Rule.** Any new text and ground pair must reach 4.5:1 in both themes before it ships. The existing floor is 4.73:1.
+**The Daylight Rule.** There is no dark ground and no dark theme. Ink is a colour for text, frames, buttons and one poster strip, never a page or section background.
 
 ## Typography
 
-**Display Font:** Commissioner (with ui-sans-serif, system-ui), self-hosted variable woff2, weights 400 to 700
-**Body Font:** Commissioner
-**Label/Mono Font:** Source Code Pro (with ui-monospace, Menlo), self-hosted woff2, weights 400 to 500
+**Display Font:** Archivo variable (wdth 62–125, wght 100–900), self-hosted, with ui-sans-serif and system-ui as fallbacks
+**Devanagari Font:** Mukta 700, a Devanagari-only subset (unicode-range U+0900–097F)
+**Label/Mono Font:** none. Monospace (ui-monospace, Menlo) appears only on real inline code.
 
-**Character:** One humanist grotesque that runs from a tight, gold 64px name down to 15px body, with a monospace kept for metadata: dates, section heads over ruled lists, table heads, and the status line.
+**Character:** A blunt, wide grotesque that behaves like painted station lettering at signage scale and like a plain printed timetable at reading scale. Mukta gives the Hindi name the same weight and presence as the Latin.
 
 ### Hierarchy
-- **Display** (`display`): the home h1 only, in gold.
-- **Display Page** (`display-page`): inner-page h1, in gold.
-- **Headline** (`headline`): the first paragraph of About, a statement set as a headline in `text`. The contact email uses the same voice at `clamp(1.6rem, 1rem + 2.6vw, 2.5rem)`.
-- **Title** (`title`): project row titles and the education card title.
-- **Title Page** (`title-page`): h2 on inner pages, sentence case, in `text`.
-- **Lede** (`lede`): the hero introduction (max 34ch) and About body copy (max 60ch). Skills terms use 18px/26px at every width. Definitions step up to 18px/26px at 48rem.
-- **Body** (`body`): the default base size. Inner pages step up to **Body Page** (`body-page`), with the measure capped at 44rem.
-- **Label** (`label`, uppercase): the header status, visible home h2s over ruled lists (Projects, Skills), table heads and the breadcrumb.
-- **Meta** (`meta`): project dates in `muted`. The covers caption uses the same face at 12px/16px, regular weight, without uppercase.
+- **Display** (800, wdth 112, --t5 clamp 52–132px, line-height 0.92, -0.02em, uppercase): the name on the home board only. The h1 is min-content wide, one word per line, so the board hugs its lettering.
+- **Headline** (800, wdth 112, --t4 clamp 34–56px, line-height 1, -0.015em): section heads in sentence case ("Projects", "Destinations", "About") and inner-page board titles; inner-page h2s keep this face and stretch at --t3. Uppercase applies only on signage: the board titles, the poster destinations (-0.01em) and the ticket's "Enquiry".
+- **Devanagari** (Mukta 700, --t4, line-height 1.15): हर्षित जोशी above the board name and पूछताछ on the ticket. Nowhere else.
+- **Title** (800, wdth 108, --t3 clamp 21–26px, line-height 1.15): timetable service names, the letter signature and the ticket email.
+- **Lead** (500, --t3, line-height 1.3): the board sentence (34ch max) and the ticket line (30ch max).
+- **Body** (400, --t2 18px, line-height 1.55, tabular numerals site-wide): paragraphs, capped at 68ch on inner pages and 52ch for standfirsts.
+- **Label** (600–700, --t1 14px, sentence case): table heads, the "via <project>" line, the live strip, captions and credits. Labels are never letterspaced and never uppercase.
 
 ### Named Rules
-**The Headings Not Kickers Rule.** A mono label may name a ruled list it sits directly above, or carry metadata (status, table heads, breadcrumb, dates). It never sits above a heading as an eyebrow. Sections whose content leads on its own (About, Contact) keep their h2 visually hidden for the outline and anchors.
+**The Five Sizes Rule.** Every text size is one of --t1 to --t5. A new size means a new role, and there isn't one.
 
-**The Balanced Wrap Rule.** h1 to h3 use `text-wrap: balance`. Paragraphs, list items and definitions use `text-wrap: pretty`.
+**The Signage Case Rule.** Uppercase belongs to painted signage: the board titles, the poster destinations and the ticket heading. Everything else is sentence case.
 
 ## Layout
 
-There is one shared frame: `max-width: calc(72rem + 2 × gutter)`, centred, with the gutter in padding. The gutter is 24px and becomes 48px at 48rem. The header, the home sections and inner pages all align to this frame. Inner-page prose is capped at 44rem; tables may run full width and scroll horizontally.
+Full-bleed sections stack vertically with a single side margin (--m, clamp 16–40px) and a section rhythm of --gap (clamp 80–150px). Printed pieces sit centred on their field. The timetable sheet and the ticket cap at 1000px and the letter at 680px.
 
-- **Home hero:** one column. At 64rem it becomes a 1fr/1fr grid (identity left, collage right) with a 64px gap and 64px/96px block padding.
-- **Collage:** a 12-column grid with a 16px gap. Sera spans 7 columns, CeresAstro 5 (3:4 aspect, lifted 16px) and EcoCell 8, starting at column 3 and pulled up 24px. The caption spans the full width and is right-aligned.
-- **Sections:** hairline `border-top` with 48px block padding, 96px at 64rem. The visible h2 sits 32px above its list.
-- **Ruled rows:** project rows and the skills list switch to a `5fr 7fr` split at 48rem, with a 32px column gap. Rows have 32px block padding (skills rows 20px) and a hairline below each.
-- **About:** at 64rem it is `5fr 7fr`, with the education card ordered first (left).
-- **Contact band:** pushed to the page foot with `margin-top: auto` on a flex column. It runs full bleed, outside the frame.
-- **Breakpoints:** 40rem (table date cells stop wrapping), 48rem, 64rem.
-- **Spacing:** steps of 4 and 8, from 4px to 96px (see `spacing`). Tap targets are at least 44px (pills) or padded with 10px block padding (nav, band links, breadcrumb).
+- **Header bar:** a 60px bar on paper, with the wordmark left and three links right. Below 26.5rem it wraps to two rows and --bar becomes 108px.
+- **Hero:** a full-bleed photograph fills the first screen under the bar (100svh minus --bar). The name board is anchored bottom-left, at most 1120px wide, and the live strip sits top-right (top-left below 48rem). With motion, the hero holds for 150svh (130svh below 48rem) so the board can dock. Without motion, the hero is exactly one screen.
+- **Timetable:** the sheet on a platform field. Below 40rem the table head is visually hidden and each row stacks as a block.
+- **Destinations:** three equal columns with a 12px gap, collapsing to one column with a 28px gap below 48rem.
+- **Letter:** the paper sheet centred over a full-bleed photograph.
+- **Inner pages:** crumb, then a full-width title board, then text at 68ch. At 72rem and up the project photo moves to a sticky right column (4:5, 520px max, 24px from the top). Below that it sits inline at 4:3.
+
+Breakpoints are 26.5rem (bar wraps), 40rem (timetable rows stack), 48rem (phone composition) and 72rem (inner-page photo column).
 
 ## Elevation & Depth
 
-The system is flat. Depth comes from tone (`bg` → `bg-2` → `bg-3`) and hairlines. Exactly one object casts a shadow: the project cover.
-
-### Shadow Vocabulary
-- **Cover drop, dark** (`box-shadow: 0 22px 44px -18px rgb(0 0 0 / 70%)`): under tilted covers only.
-- **Cover drop, light** (`box-shadow: 0 22px 44px -20px rgb(64 45 0 / 35%)`): the same role, as a warm brown shadow on paper.
+The system is flat and uses no shadows. Depth is material: paper laid on platform concrete, a yellow board and a paper letter laid over photographs, and a ticket cut out of the ground. The only gradient in the build is the ticket's alpha mask, which cuts the notches; it is never a visible gradient, and it is removed below 48rem.
 
 ### Named Rules
-**The One Object Rule.** Only covers lift. Cards, pills, the band and callouts are flat.
+**The Laid-On Rule.** A surface reads as raised only because it is a filled panel on a contrasting field or photograph. Never use box-shadow, glow, blur or translucent glass.
 
 ## Shapes
 
-The shapes follow the Stitch radius scale. Pills (`full`) are for actions, cover labels and the skip link. Covers are softly rounded (`md`). Callouts use `DEFAULT`. The education card and inline code are nearly square (`sm`). The status dot and avatar are circles. Borders are always 1px. The covers tilt at -3°, +3° and +1°, and that tilt is the system's one deliberate break from the grid.
+Every corner is square (0px). Edges come from the station's own materials:
+- **Board frame:** a black frame painted inside the name board, drawn as an ink outline (3–6px) with a negative offset (10–18px).
+- **Timetable head rule:** a 6px ink bar above the sheet's heading. The sheet is straight-cut, with no scallops.
+- **Table rules:** a 3px ink rule under the head row and 1px platform rules between rows.
+- **Ticket:** two semicircular 16px notches where a 6px dotted paper perforation crosses the ticket. On phones the ticket stands upright and the perforation runs across.
+- **Photographs:** 4:5 posters, 4:3 inline on narrow inner pages, and full-bleed fields.
 
-Icons are drawn, never typed. Four stroked arrows (down, right, left, out-arrow) are stored as SVG data URIs in `--i-down`, `--i-right`, `--i-left` and `--i-out`. They are painted with `background: currentColor` through `mask`, so they inherit text colour. This is the only icon method available: ssg strips inline `<svg>`.
+These are the only lines in the system, apart from the focus ring and link underlines.
 
 ## Components
 
-### Buttons (pill links)
-Confident, but there are only two.
-- **Shape:** full pill (999px), min-height 44px, padding 10px 24px, weight 500, 8px icon gap.
-- **Primary:** `accent` fill with `on-btn` ink. On hover the fill moves to `btn-hover` (lighter gold in dark, darker bronze in light). 150ms ease-out.
-- **Ghost:** 1px `line` border with `text` ink and a trailing down-arrow mask. On hover the border and ink turn `accent`.
-- **Focus:** the global ring, 2px solid `accent` offset 3px.
-- These are `<a>` elements written as Markdown links inside an HTML wrapper. ssg does not allow `<button>`.
+### Buttons
+Solid and blunt, like a stamped counter sign.
+- **Shape:** square (0px).
+- **Primary:** an ink fill with sign-yellow lettering, 700 weight, 14px 26px padding. It appears as "Email me" on the board and "Write to me" on the ticket.
+- **Hover / Focus:** hover changes the fill to worn ink over 160ms ease-out, and the lettering stays yellow. Active nudges the button down 1px. Focus is the global 3px ink outline at a 3px offset.
+- **Secondary:** a plain underlined 700 link beside the primary ("See projects"). The underline is 0.08em and thickens to 0.14em on hover.
 
 ### Navigation
-- **Header:** status line on the left, with an 8px gold dot and a mono label in `text-2`. Links sit on the right: Home, Projects, Contact, in `text-2` with a 24px gap and 10px block padding. Hover turns them `accent`. The header wraps on narrow screens (status above links). There is no hamburger menu.
-- **Breadcrumb (inner pages):** a mono label in `muted` with a left-arrow mask. Hover turns it `accent`.
+- **Header bar:** the wordmark at 800, wdth 118, with three links at 500 and no underline at rest. On hover they gain a 0.14em underline, with 10px block padding for the touch target. No sticky header and no hamburger menu: below 26.5rem the bar wraps.
+- **Crumb:** one underlined 700 link above the inner-page board.
 
-### Project Cover (signature)
-- A link wrapping a schematic SVG. Images are 4:3 (CeresAstro 3:4), with a 12px radius, a 1px `#4d4639` border and the cover drop shadow, rotated by `--tilt`.
-- The label pill sits bottom-left (CeresAstro top-left): `rgb(19 19 17 / 88%)` fill, `#e5e2de` ink, 13px/18px weight 500, with a trailing right-arrow mask.
-- **Hover / focus:** the cover rotates to 0° and scales to 1.015 over 260ms on `cubic-bezier(.16, 1, .3, 1)`. The label arrow nudges 2px.
-- **Load:** covers `settle` from 0° and 36px lower into their tilt over 1100ms on the same ease, with `backwards` fill and a 0 / 90 / 180ms stagger. This is the page's only authored motion. It is removed under `prefers-reduced-motion`, as are all transitions.
-- **Art:** dark-plate schematics (fill `#1C1C1A`, gold and parchment strokes) with **no text inside**. SVG loaded through `<img>` cannot use the page fonts, so names live in the HTML label. Covers are illustrations and always carry the caption "Covers are schematic illustrations, not project data."
+### Name Board (signature)
+A sign-yellow panel with the inset black frame. It is fit-content and holds the Devanagari name, the display name, the lead sentence and the actions. With motion, it is pinned while the hero holds and docks to 0.6 scale from its bottom-left corner over the first 55svh of scroll. On inner pages the same board spans the full width with a headline-size title.
 
-### Ruled Row (projects list)
-- The title (`title`, gold) has a trailing right-arrow mask that nudges 3px on hover, and the title gains an underline. The description is in `text-2` (max 60ch). The date is in `meta`, `muted`.
-- Rows have a hairline above the list and below each row. There are no cards and no backgrounds.
+### Live Strip
+A red block with white 14px 600 text: "Open to internships · Jammu <time>". The time is filled by the only script on the site, and without script it reads "IST". It never pulses and carries no dot.
 
-### Definition Rows (skills)
-- The `dt` is in gold, 18px/26px weight 500. The `dd` is in `text-2`. Each row is ruled with a hairline and laid out `5fr 7fr` from 48rem.
+### Printed Timetable
+A real Markdown table (Service / Route / Runs) on a paper sheet over platform concrete. The sheet has the 6px head rule, title-size service names that link to project pages, and "Runs" dates that never wrap. With motion, the rows flap down into place (rotateX from -70°).
 
-### Cards / Containers
-- **Education card:** `bg-3`, 1px `line` border, 4px radius, 32px padding, no shadow. Its title is in gold `title`. An inner hairline separates the degree line.
-- **Callout (blockquote):** `bg-2`, 1px `line` border, 8px radius, padding 16px 20px.
+The sheet holds groups, each under an h3 at title size (Archivo 800, 108%) with its own table: "Coursework and Inter-IIT" (Service / Route: method → result / Runs) and "Open source" (Project / What it is / My part / When). In the open-source group, the My part column is set at 600 weight so the role stays legible. Each open-source project also has a page of its own, whose picture is a screenshot of the project's live site.
 
-### Contact Band
-- Full-bleed `band` with `on-band` ink, centred, with a 24px stack gap and 64px block padding. It appears on every page. The email is the headline-sized link. LinkedIn and GitHub are weight 500 links with the out-arrow mask, and hover adds an underline. The focus ring switches to `on-band`.
+### Destination Posters
+A 4:5 photograph above a label strip. The strip holds the destination at headline size in uppercase, then "via <project>" at 14px 700, then the caption at 14px. The three strips cycle sign/ink, ink/paper and platform/ink, assigned by position because the sanitiser strips inline styles. With motion, each tile lifts and its image settles from 1.1 scale.
 
-### Links
-- The colour is `accent`, with a 1px underline at 40% `currentColor` and offset .22em. On hover the underline goes solid. Links leaving the site get the out-arrow mask at .7em and 70% opacity.
+### Letter
+A paper sheet over a full-bleed photograph of the campus, signed with the name at title size. With motion, the sheet and its paragraphs rise into place.
 
-### Tables (inner pages)
-- Rows are ruled with hairlines and padded 14px 24px 14px 0. Heads use the mono `label` in `muted`, and cells are in `text-2`. Numerals are tabular, and the first-column link is weight 500.
+### Enquiry Ticket
+On every page. A sign-yellow ticket, split 1.1:1 into the main part (the uppercase "Enquiry" heading, पूछताछ and the lead line) and the stub (the email address at title size, the profile links, the Jammu time and the primary button). The perforation and notches are described in Shapes. With motion, the stub tears slightly away (18px across and 1.5°) as the ticket enters view.
+
+### Content Blocks
+Blockquotes and inline code sit on platform concrete. Inner-page tables reuse the timetable rules. List markers are ink.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep page content as Markdown inside HTML wrappers. Every page also ships as `.md` and `.txt`.
-- **Do** draw new icons as stroked 24×24 SVG data URIs in a `--i-*` custom property, painted through `mask` with `currentColor`.
-- **Do** separate sections with a single `line` hairline and list items with ruled rows.
-- **Do** use gold for the one or two things per region that are the point: a name, a title, the primary action.
-- **Do** check every new text pair at 4.5:1 or better in both dark and light.
-- **Do** put any new motion under `prefers-reduced-motion: no-preference` and use `var(--ease)`.
-- **Do** keep cover art text-free, schematic and captioned as illustration.
+- **Do** build each new section as another piece of station material (a sign, a sheet, a poster, a ticket) laid on paper, concrete or a photograph.
+- **Do** keep every text pair at AA or better. The measured pairs are ink on paper 16.4, ink on sign 12.6, muted on paper 8.1, sign on muted 6.25 and white on red 6.0.
+- **Do** use the five type sizes (--t1 to --t5) and Archivo's width axis: 108 for titles, 112 for headlines and signage, 118 for the wordmark.
+- **Do** use real, credited photographs, credit them on the page, embed their provenance, and caption each for what it actually shows rather than as the project's own data.
+- **Do** put motion inside prefers-reduced-motion: no-preference and @supports (animation-timeline), and drive it from scroll, so the page without motion is complete and exactly one screen tall in the hero.
+- **Do** keep content as Markdown inside thin HTML wrappers, so the .md and .txt variants stay readable.
+- **Do** keep the ticket at the end of every page.
 
 ### Don't:
-- **Don't** use inline `<svg>`, `<script>`, `<button>` or `style=""` in pages or templates. ssg strips them, and only `skeleton.html` is trusted.
-- **Don't** add JavaScript.
-- **Don't** put a mono label above a heading as an eyebrow or kicker.
-- **Don't** use icon fonts or glyph characters as icons.
-- **Don't** add shadows to anything but covers.
-- **Don't** theme the covers or the contact band to the light palette.
-- **Don't** load fonts from a CDN. Both faces are self-hosted and declared in `skeleton.html`.
-- **Don't** present covers as data, screenshots or photographs.
-- **Don't** fabricate quotes, endorsements, testimonials or metrics.
+- **Don't** reintroduce a dark ground, a dark theme, gold or any dark-and-gold pairing. The user rejected them.
+- **Don't** use red anywhere but the live strip, and never set red text on yellow (4.13:1).
+- **Don't** use gradients, apart from the ticket's alpha notch mask, or shadows of any kind.
+- **Don't** draw lines other than the board frame, the timetable head rule, the table rules and the perforation (the focus ring and link underlines excepted).
+- **Don't** add eyebrows or kickers above headings, or tiny letterspaced uppercase labels.
+- **Don't** round corners.
+- **Don't** add an oversized footer wordmark, a pulsing status dot or decorative icons.
+- **Don't** use monospace for anything but real code.
+- **Don't** put svg, script, button or inline styles in pages or templates. The sanitiser strips them, and only skeleton.html is trusted.
+- **Don't** add JavaScript beyond the Jammu clock.

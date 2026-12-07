@@ -3,9 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#131311" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffd100">
   {{if description}}<meta name="description" content="{{description}}">{{end}}
   {{if noindex}}<meta name="robots" content="noindex">{{else}}<link rel="canonical" href="{{canonical_url}}">{{end}}
   <meta property="og:type" content="website">
@@ -14,10 +13,10 @@
   {{if og_description}}<meta property="og:description" content="{{og_description}}">{{end}}
   {{if absolute_url}}<meta property="og:url" content="{{absolute_url}}">{{end}}
   <title></title>
-  <link rel="preload" href="{{asset "assets/fonts/commissioner-latin.woff2"}}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{asset "assets/fonts/archivo-latin.woff2"}}" as="font" type="font/woff2" crossorigin>
   <style>
-    @font-face { font-family: "Commissioner"; src: url("{{asset "assets/fonts/commissioner-latin.woff2"}}") format("woff2"); font-weight: 400 700; font-display: swap; }
-    @font-face { font-family: "Source Code Pro"; src: url("{{asset "assets/fonts/source-code-pro-latin.woff2"}}") format("woff2"); font-weight: 400 500; font-display: swap; }
+    @font-face { font-family: "Archivo"; src: url("{{asset "assets/fonts/archivo-latin.woff2"}}") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+    @font-face { font-family: "Mukta"; src: url("{{asset "assets/fonts/mukta-hi-700.woff2"}}") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0900-097F, U+200C-200D, U+25CC; }
   </style>
   <style>{{inline "style.css"}}</style>
   <link rel="icon" type="image/svg+xml" href="{{asset "assets/logo.svg"}}">
@@ -28,16 +27,23 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
-  <p class="status"><span class="dot" aria-hidden="true"></span>Open to internships</p>
+  <a class="wordmark" href="/">harshit.quest</a>
   <nav aria-label="Site">
     <ul>
-      <li><a href="/">Home</a></li>
-      <li><a href="/projects/">Projects</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 </header>
 <main id="main">
 </main>
+<script>
+  // The local time in Jammu, so a visitor knows when a reply is likely. Without script the markup says "IST".
+  const clock = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit" });
+  const tick = () => { for (const el of document.querySelectorAll("[data-clock]")) el.textContent = clock.format(new Date()); };
+  tick();
+  setInterval(tick, 20000);
+</script>
 </body>
 </html>
