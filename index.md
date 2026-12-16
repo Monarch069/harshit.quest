@@ -1,5 +1,5 @@
 ---
-description: "Harshit Joshi, B.Tech Mathematics and Computing student at IIT Jammu: time-series ML, Chandrayaan-2 signal detection, air-cleaner hardware, and open-source work on Knock, Stillpost and Proof402."
+description: "Harshit Joshi, B.Tech Mathematics and Computing student at IIT Jammu: time-series ML, Chandrayaan-2 signal detection, physics-guided exoplanet detection, air-cleaner hardware, and open-source work on Knock, Stillpost and Proof402."
 page_title: "Harshit Joshi"
 title: "Harshit Joshi | Mathematics & Computing, IIT Jammu"
 ---
@@ -29,7 +29,7 @@ First-year Mathematics and Computing student at IIT Jammu.
 
 ## Projects
 
-Three projects of my own, each running from a method to a result, and three open-source projects I've worked on with Rajdeep Malakar.
+Four projects of my own, each running from a method to a result, and three open-source projects I've worked on with Rajdeep Malakar.
 
 ### Coursework and Inter-IIT
 
@@ -38,6 +38,12 @@ Three projects of my own, each running from a method to a result, and three open
 | [EcoCell Air Cleaner](/projects/ecocell/) | Interviews with small-factory owners → an electrostatic precipitator in a slide-out cassette, tested with PM sensors | Aug 2026 – present |
 | [Sera](/projects/sera/) | ~9.3M second-level market sequences → causal Hold/Long/Short calls from an XGBoost classifier | Sep – Oct 2026 |
 | [CeresAstro](/projects/ceresastro/) | Chandrayaan-2 XSM light curves → 36 candidate solar X-ray bursts in ~100 observed hours | Sep – Oct 2026 |
+
+### Research
+
+| Service | Route: method → result | Runs |
+|---|---|---|
+| [HELIOS-ECHO](/projects/helios-echo/) | Simulated flares, CMEs and planetary radio echoes → one pre-registered test on unseen systems: no better than simple baselines, reproduced exactly | Nov – Dec 2026 |
 
 ### Open source
 
