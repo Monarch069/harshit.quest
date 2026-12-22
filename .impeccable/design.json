@@ -1,340 +1,180 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T21:19:03+00:00",
+  "generatedAt": "2026-12-22T00:00:00+00:00",
   "title": "Design System: harshit.quest",
   "extensions": {
     "colorMeta": {
-      "paper": {
+      "ground": {
         "role": "neutral",
-        "displayName": "Timetable Paper",
-        "canonical": "#f2f2ef",
-        "tonalRamp": [
-          "#292924",
-          "#4a4a40",
-          "#6c6c5b",
-          "#8f8f75",
-          "#a9a998",
-          "#c4c4bb",
-          "#ddddd9",
-          "#f3f3f2"
-        ]
+        "displayName": "Ground"
       },
       "ink": {
-        "role": "neutral",
-        "displayName": "Station Ink",
-        "canonical": "#141414",
-        "tonalRamp": [
-          "#262626",
-          "#454545",
-          "#636363",
-          "#828282",
-          "#a1a1a1",
-          "#bfbfbf",
-          "#dbdbdb",
-          "#f2f2f2"
-        ]
-      },
-      "muted": {
-        "role": "neutral",
-        "displayName": "Worn Ink",
-        "canonical": "#4a4843",
-        "tonalRamp": [
-          "#272725",
-          "#474642",
-          "#68655f",
-          "#88857c",
-          "#a5a29d",
-          "#c1c0bd",
-          "#dcdcda",
-          "#f3f2f2"
-        ]
-      },
-      "sign": {
         "role": "primary",
-        "displayName": "Name-board Yellow",
-        "canonical": "#ffd100",
-        "tonalRamp": [
-          "#3c3410",
-          "#776513",
-          "#ba9b0d",
-          "#fed107",
-          "#f0d451",
-          "#ecdc93",
-          "#f0e8c7",
-          "#f8f6ec"
-        ]
+        "displayName": "Ink"
       },
-      "platform": {
+      "slate": {
         "role": "neutral",
-        "displayName": "Platform Concrete",
-        "canonical": "#d9d6ce",
-        "tonalRamp": [
-          "#292823",
-          "#4b483f",
-          "#6e6859",
-          "#928972",
-          "#aba597",
-          "#c5c2ba",
-          "#dedcd9",
-          "#f3f3f2"
-        ]
+        "displayName": "Slate"
       },
-      "red": {
-        "role": "secondary",
-        "displayName": "Railway Red",
-        "canonical": "#c21d17",
-        "tonalRamp": [
-          "#381615",
-          "#6c201e",
-          "#a7241f",
-          "#e32821",
-          "#df6662",
-          "#e29f9c",
-          "#ebcccb",
-          "#f7eeee"
-        ]
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist"
       },
-      "on-red": {
+      "coral": {
         "role": "secondary",
-        "displayName": "Strip White",
-        "canonical": "#ffffff",
-        "tonalRamp": [
-          "#262626",
-          "#454545",
-          "#636363",
-          "#828282",
-          "#a1a1a1",
-          "#bfbfbf",
-          "#dbdbdb",
-          "#f2f2f2"
-        ]
+        "displayName": "Coral"
+      },
+      "ember": {
+        "role": "secondary",
+        "displayName": "Ember"
+      },
+      "dusk": {
+        "role": "primary",
+        "displayName": "Dusk"
+      },
+      "lilac": {
+        "role": "neutral",
+        "displayName": "Lilac"
+      },
+      "on-dusk": {
+        "role": "neutral",
+        "displayName": "On dusk"
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "The name on the home board only; uppercase, one word per line."
+        "purpose": "The name on the home page."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Section heads (sentence case) and signage titles (uppercase on boards, posters, ticket)."
-      },
-      "devanagari": {
-        "displayName": "Devanagari",
-        "purpose": "हर्षित जोशी and पूछताछ only."
+        "purpose": "Section headings and page titles."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Timetable service names, letter signature, ticket email."
+        "purpose": "Project and subsection titles."
       },
       "lead": {
         "displayName": "Lead",
-        "purpose": "The board sentence and the ticket line."
+        "purpose": "The hero sentences and each project's result line."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Reading text; tabular numerals site-wide."
+        "purpose": "Running text."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Table heads, 'via' lines, live strip, captions; sentence case, never tracked."
+        "purpose": "Captions and credits."
       }
     },
     "shadows": [],
     "motion": [
       {
-        "name": "gate",
-        "value": "@media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) { ... } }",
-        "purpose": "All motion lives inside both gates; without them the page is static and complete."
+        "name": "timeline",
+        "value": "animation-timeline: view(); scaleY 0 to 1",
+        "purpose": "The spine warms from mist to coral as the visitor reads. Gated by prefers-reduced-motion and @supports."
       },
       {
-        "name": "dock",
-        "value": "animation: dock linear both; animation-timeline: scroll(root); animation-range: 0 55svh; @keyframes dock { to { transform: scale(.6) } }; transform-origin: 0 100%",
-        "purpose": "The name board docks to 0.6 scale from its bottom-left corner."
+        "name": "node",
+        "value": "animation-range: cover 32% cover 38%",
+        "purpose": "Each node and its burst light when the line reaches them."
       },
       {
-        "name": "hero-hold",
-        "value": "height: calc(150svh - var(--bar)); 130svh below 48rem",
-        "purpose": "Docking travel; applies only when motion runs. Otherwise the hero is calc(100svh - var(--bar))."
-      },
-      {
-        "name": "drift",
-        "value": "scroll(root) 0 100svh; from { transform: scale(1.12) }",
-        "purpose": "The hero photograph drifts back as the page scrolls."
-      },
-      {
-        "name": "flap",
-        "value": "view() entry 0% cover 30%; from { transform: perspective(600px) rotateX(-70deg); opacity: .3 }; transform-origin: 50% 0",
-        "purpose": "Timetable rows flap down like a split-flap board."
-      },
-      {
-        "name": "lift + settle",
-        "value": "tile: view() entry 0% cover 35%, from translateY(40px); img: entry 0% cover 45%, from scale(1.1)",
-        "purpose": "Posters lift; their photographs settle."
-      },
-      {
-        "name": "rise",
-        "value": "view() entry 0% cover 35% (sheet), 25% (paragraphs); from { transform: translateY(28px); opacity: .6 }",
-        "purpose": "The letter and its paragraphs rise."
-      },
-      {
-        "name": "tear",
-        "value": "view() entry 5% cover 40%; from { transform: translateX(18px) rotate(1.5deg) }",
-        "purpose": "The ticket stub tears into place."
-      },
-      {
-        "name": "state",
-        "value": "160ms ease-out (color, background-color, text-decoration-color)",
-        "purpose": "Link and button hover transitions."
+        "name": "link",
+        "value": "160ms ease-out",
+        "purpose": "Underline and fill colour on hover."
       }
     ],
     "breakpoints": [
       {
-        "name": "bar-wrap",
-        "value": "26.5rem"
-      },
-      {
-        "name": "table-stack",
-        "value": "40rem"
+        "name": "smallest-phone",
+        "value": "23rem"
       },
       {
         "name": "phone",
-        "value": "48rem"
+        "value": "44rem"
       },
       {
-        "name": "page-columns",
-        "value": "72rem"
+        "name": "tablet-timeline",
+        "value": "64rem"
+      },
+      {
+        "name": "photo-beside-text",
+        "value": "70rem"
+      },
+      {
+        "name": "short-window",
+        "value": "32rem tall"
       }
     ]
   },
   "components": [
     {
-      "name": "Primary Button",
+      "name": "Email pill",
       "kind": "button",
-      "refersTo": "button-primary",
-      "description": "Ink fill, sign-yellow lettering; the one call to action on the board and the ticket.",
-      "html": "<a class=\"ds-btn\" href=\"#\">Email me</a>",
-      "css": ":host{--paper:#f2f2ef;--ink:#141414;--muted:#4a4843;--sign:#ffd100;--platform:#d9d6ce;--red:#c21d17} .ds-btn{display:inline-block;padding:14px 26px;background:var(--ink,#141414);color:var(--sign,#ffd100);font-family:Archivo,Mukta,ui-sans-serif,system-ui,sans-serif;font-size:18px;font-weight:700;text-decoration:none;border-radius:0;transition:background-color 160ms ease-out}.ds-btn:hover{background:var(--muted,#4a4843)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:3px solid var(--ink,#141414);outline-offset:3px;}"
+      "refersTo": "email-pill",
+      "description": "The one filled control in the hero.",
+      "html": "<a class=\"ds-pill\" href=\"#\">Email</a>",
+      "css": ":host{--ground:#f7f8fb;--ink:#1f1a30;--slate:#47415b;--mist:#dcdae5;--coral:#f0906c;--ember:#d4623f;--dusk:#2c2442;--lilac:#cbc4da} .ds-pill{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:24px;background:var(--ink);color:#fff;font:700 18px \"National Park\",system-ui,sans-serif;text-decoration:none}"
     },
     {
-      "name": "Text Link",
-      "kind": "button",
-      "description": "Secondary action beside the primary button: an underlined 700 link that thickens on hover.",
-      "html": "<a class=\"ds-link\" href=\"#\">See projects</a>",
-      "css": ":host{--paper:#f2f2ef;--ink:#141414;--muted:#4a4843;--sign:#ffd100;--platform:#d9d6ce;--red:#c21d17} .ds-link{color:var(--ink,#141414);font-family:Archivo,Mukta,ui-sans-serif,system-ui,sans-serif;font-size:18px;font-weight:700;text-decoration-thickness:.08em;text-underline-offset:.2em}.ds-link:hover{text-decoration-thickness:.14em}.ds-link:focus-visible{outline:3px solid var(--ink,#141414);outline-offset:3px;}"
-    },
-    {
-      "name": "Header Bar",
-      "kind": "nav",
-      "refersTo": "header-bar",
-      "description": "Wide wordmark left, three plain links right; wraps to two rows on narrow phones.",
-      "html": "<header class=\"ds-bar\"><a class=\"ds-wm\" href=\"#\">harshit.quest</a><nav><a href=\"#\">Projects</a><a href=\"#\">About</a><a href=\"#\">Contact</a></nav></header>",
-      "css": ":host{--paper:#f2f2ef;--ink:#141414;--muted:#4a4843;--sign:#ffd100;--platform:#d9d6ce;--red:#c21d17} .ds-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding:6px 24px;background:var(--paper,#f2f2ef);color:var(--ink,#141414);font-family:Archivo,Mukta,ui-sans-serif,system-ui,sans-serif;font-size:18px}.ds-bar a{color:inherit;text-decoration:none;padding-block:10px;display:inline-block}.ds-wm{font-weight:800;font-stretch:118%}.ds-bar nav{display:flex;gap:24px}.ds-bar nav a{font-weight:500}.ds-bar nav a:hover{text-decoration:underline;text-decoration-thickness:.14em}.ds-bar a:focus-visible{outline:3px solid var(--ink,#141414);outline-offset:3px;}"
-    },
-    {
-      "name": "Name Board",
+      "name": "Timeline node",
       "kind": "custom",
-      "refersTo": "name-board",
-      "description": "The station name board: sign yellow, inset black frame, Devanagari above the uppercase name.",
-      "html": "<div class=\"ds-board\"><p class=\"ds-hi\" lang=\"hi\">हर्षित जोशी</p><h1>Harshit Joshi</h1><p class=\"ds-lead\">First-year Mathematics and Computing student at IIT Jammu.</p></div>",
-      "css": ":host{--paper:#f2f2ef;--ink:#141414;--muted:#4a4843;--sign:#ffd100;--platform:#d9d6ce;--red:#c21d17} .ds-board{width:fit-content;padding:40px 44px;background:var(--sign,#ffd100);color:var(--ink,#141414);outline:5px solid var(--ink,#141414);outline-offset:-14px;font-family:Archivo,Mukta,ui-sans-serif,system-ui,sans-serif;}.ds-board>*{margin:0}.ds-hi{font-family:Mukta,Archivo,sans-serif;font-size:40px;font-weight:700;line-height:1.15}.ds-board h1{width:min-content;font-size:80px;font-weight:800;font-stretch:112%;line-height:.92;letter-spacing:-.02em;text-transform:uppercase}.ds-lead{max-width:34ch;margin-top:16px;font-size:23px;font-weight:500;line-height:1.3}"
+      "refersTo": "timeline-node",
+      "description": "A coral disc on the spine with the project's own icon. A light-curve burst sits under it.",
+      "html": "<span class=\"ds-node\"></span>",
+      "css": ":host{--ground:#f7f8fb;--ink:#1f1a30;--slate:#47415b;--mist:#dcdae5;--coral:#f0906c;--ember:#d4623f;--dusk:#2c2442;--lilac:#cbc4da} .ds-node{display:block;width:64px;height:64px;border-radius:50%;background:var(--coral)}"
     },
     {
-      "name": "Live Strip",
-      "kind": "chip",
-      "refersTo": "live-strip",
-      "description": "The only red element: availability and the current Jammu time.",
-      "html": "<p class=\"ds-live\">Open to internships · Jammu <span>14:05</span></p>",
-      "css": ":host{--paper:#f2f2ef;--ink:#141414;--muted:#4a4843;--sign:#ffd100;--platform:#d9d6ce;--red:#c21d17} .ds-live{display:inline-flex;gap:10px;margin:0;padding:10px 16px;background:var(--red,#c21d17);color:#fff;font-family:Archivo,Mukta,ui-sans-serif,system-ui,sans-serif;font-size:14px;font-weight:600}"
-    },
-    {
-      "name": "Printed Timetable",
+      "name": "Page head",
       "kind": "custom",
-      "refersTo": "timetable-sheet",
-      "description": "A real table on a straight-cut paper sheet over platform concrete, under a 6px ink head rule.",
-      "html": "<div class=\"ds-field\"><div class=\"ds-sheet\"><h2>Projects</h2><table><thead><tr><th>Service</th><th>Route: method → result</th><th>Runs</th></tr></thead><tbody><tr><td><a href=\"#\">Sera</a></td><td>~9.3M second-level sequences → Hold/Long/Short calls</td><td>Sep – Oct 2026</td></tr></tbody></table></div></div>",
-      "css": ":host{--paper:#f2f2ef;--ink:#141414;--muted:#4a4843;--sign:#ffd100;--platform:#d9d6ce;--red:#c21d17} .ds-field{padding:32px;background:var(--platform,#d9d6ce)}.ds-sheet{max-width:1000px;margin:auto;padding:40px 32px;background:var(--paper,#f2f2ef);color:var(--ink,#141414);font-family:Archivo,Mukta,ui-sans-serif,system-ui,sans-serif;font-size:18px;line-height:1.55;font-variant-numeric:tabular-nums}.ds-sheet h2{margin:0;padding-top:18px;border-top:6px solid var(--ink,#141414);font-size:44px;font-weight:800;font-stretch:112%;line-height:1;letter-spacing:-.015em}.ds-sheet table{width:100%;margin-top:32px;border-collapse:collapse}.ds-sheet th{padding:0 16px 10px 0;border-bottom:3px solid var(--ink,#141414);color:var(--muted,#4a4843);font-size:14px;font-weight:600;text-align:left}.ds-sheet td{padding:22px 16px 22px 0;border-bottom:1px solid var(--platform,#d9d6ce);vertical-align:top}.ds-sheet td:first-child{width:30%;font-size:23px;font-weight:800;font-stretch:108%;line-height:1.15}.ds-sheet td:first-child a{color:inherit;text-decoration:none}.ds-sheet td:first-child a:hover{text-decoration:underline;text-decoration-thickness:.14em}.ds-sheet td:last-child{white-space:nowrap;font-weight:600}.ds-sheet a:focus-visible{outline:3px solid var(--ink,#141414);outline-offset:3px;}"
+      "refersTo": "page-head",
+      "description": "White title on the ground, under the skyline picture.",
+      "html": "<h1 class=\"ds-head\">HELIOS-ECHO</h1>",
+      "css": ":host{--ground:#f7f8fb;--ink:#1f1a30;--slate:#47415b;--mist:#dcdae5;--coral:#f0906c;--ember:#d4623f;--dusk:#2c2442;--lilac:#cbc4da} .ds-head{margin:0;padding:32px;background:var(--dusk);color:#fff;font:700 56px/1.05 \"National Park\",system-ui,sans-serif;text-align:center}"
     },
     {
-      "name": "Destination Poster",
-      "kind": "card",
-      "refersTo": "poster-strip-sign",
-      "description": "A 4:5 photograph over a label strip: destination, 'via <project>', caption. Strips cycle sign/ink, ink/paper, platform/ink.",
-      "html": "<div class=\"ds-tile\"><div class=\"ds-img\"></div><p class=\"ds-dest\">The Sun</p><p class=\"ds-via\">via CeresAstro</p><p class=\"ds-cap\">An X3.2 flare on 14 May 2013, seen by NASA's SDO.</p></div>",
-      "css": ":host{--paper:#f2f2ef;--ink:#141414;--muted:#4a4843;--sign:#ffd100;--platform:#d9d6ce;--red:#c21d17} .ds-tile{display:flex;flex-direction:column;max-width:320px;overflow:hidden;font-family:Archivo,Mukta,ui-sans-serif,system-ui,sans-serif;}.ds-tile>*{margin:0}.ds-img{aspect-ratio:4/5;background:var(--platform,#d9d6ce)}.ds-tile p{padding:0 16px;background:var(--sign,#ffd100);color:var(--ink,#141414)}.ds-dest{padding-top:18px!important;font-size:44px;font-weight:800;font-stretch:112%;line-height:1;letter-spacing:-.01em;text-transform:uppercase}.ds-via{padding-top:10px!important;font-size:14px;font-weight:700}.ds-cap{padding-bottom:18px!important;font-size:14px;line-height:1.45}"
-    },
-    {
-      "name": "Enquiry Ticket",
+      "name": "Link",
       "kind": "custom",
-      "refersTo": "enquiry-ticket",
-      "description": "On every page: a notched sign-yellow ticket with a dotted paper perforation and the email stub.",
-      "html": "<div class=\"ds-ticket\"><div class=\"ds-main\"><h2>Enquiry</h2><p class=\"ds-hi\" lang=\"hi\">पूछताछ</p></div><div class=\"ds-stub\"><a class=\"ds-mail\" href=\"#\">harshit@harshit.quest</a><a class=\"ds-btn\" href=\"#\">Write to me</a></div></div>",
-      "css": ":host{--paper:#f2f2ef;--ink:#141414;--muted:#4a4843;--sign:#ffd100;--platform:#d9d6ce;--red:#c21d17} .ds-ticket{--notch:16px;display:grid;grid-template-columns:1.1fr 1fr;max-width:1000px;background:var(--sign,#ffd100);color:var(--ink,#141414);font-family:Archivo,Mukta,ui-sans-serif,system-ui,sans-serif;mask:radial-gradient(var(--notch) at 52% 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(var(--notch) at 52% 100%,#0000 97%,#000) bottom/100% 51% no-repeat}.ds-main,.ds-stub{padding:40px 32px}.ds-main>*{margin:0}.ds-main h2{font-size:44px;font-weight:800;font-stretch:112%;line-height:1;text-transform:uppercase}.ds-hi{font-family:Mukta,Archivo,sans-serif;font-size:40px;font-weight:700;line-height:1.15}.ds-stub{display:flex;flex-direction:column;align-items:flex-start;gap:14px;border-left:6px dotted var(--paper,#f2f2ef)}.ds-mail{color:inherit;font-size:23px;font-weight:800}.ds-btn{display:inline-block;padding:14px 26px;background:var(--ink,#141414);color:var(--sign,#ffd100);font-weight:700;text-decoration:none}.ds-btn:hover{background:var(--muted,#4a4843)}.ds-ticket a:focus-visible{outline:3px solid var(--ink,#141414);outline-offset:3px;}"
+      "description": "Ink text with a 2px ember underline.",
+      "html": "<a class=\"ds-link\" href=\"#\">CeresAstro</a>",
+      "css": ":host{--ground:#f7f8fb;--ink:#1f1a30;--slate:#47415b;--mist:#dcdae5;--coral:#f0906c;--ember:#d4623f;--dusk:#2c2442;--lilac:#cbc4da} .ds-link{color:var(--ink);text-decoration:underline 2px var(--ember);text-underline-offset:.22em;font:400 18px \"National Park\",system-ui,sans-serif}"
     }
   ],
   "narrative": {
-    "northStar": "The Station",
-    "overview": "The site is a railway station named Harshit Joshi. The visitor steps off at a yellow Indian Railways name board, reads a printed timetable on the platform, passes destination posters, picks up a letter, and ends at the enquiry counter's ticket. Every section is one piece of a station's printed and painted material, built as a filled shape with real edges on a light ground. Nothing is a generic card.\n\nThe world is light only. The ground is timetable paper and the text is black ink. Concrete fields set the printed sheets apart. Sign yellow is the one loud colour, and it marks the things a station paints: the name board, the posters and the ticket. Railway red appears on exactly one element, the live strip. Type is one variable grotesque, Archivo, pushed wide and heavy for signage and kept plain for reading. Devanagari in Mukta stands above the Latin name, as it does on the real boards. The photographs are real places from open collections, credited on the page, and captioned for what they actually show.\n\nThe user rejected the previous dark charcoal and gold build, and named its \"dark + gold colours\" and its \"template / AI look\". Neither returns in any form.",
+    "northStar": "Dusk over the campus",
+    "overview": "The site opens at sunset under the real sky over IIT Jammu and ends after dark, with the same street lamps lit.",
     "keyCharacteristics": [
-      "Light only: paper ground, ink text, no dark theme and no dark sections other than one ink poster strip.",
-      "Sign yellow carries the identity. Red marks the live strip and nothing else.",
-      "Signage is uppercase, wide (112%) and heavy (800). Reading text is sentence case at 18px.",
-      "Square corners, no shadows, no gradients. Depth comes from paper laid on concrete or photographs.",
-      "Real photographs only, credited, with honest captions.",
-      "Scroll-driven motion that degrades to a static, complete page."
+      "One real campus photograph, edited so the ground is a flat silhouette",
+      "Violet ink name against the light",
+      "A coral timeline with an icon and a light-curve burst per project",
+      "One rounded typeface in two weights",
+      "No shadows and no cards"
     ],
     "rules": [
       {
-        "name": "The One Signal Rule",
-        "body": "Red marks the live strip and nothing else: no red hovers, links, headings or icons. If a second red element appears, one of them is wrong.",
+        "name": "The silhouette rule",
+        "body": "Whatever stands against the light is dark ink; whatever stands on the ground is white.",
         "section": "colors"
       },
       {
-        "name": "The No Red On Yellow Rule",
-        "body": "Red text on sign yellow reads at only 4.13:1. Never set red on yellow, and never put the live strip on a yellow board.",
+        "name": "The coral rule",
+        "body": "Coral is a fill, never text.",
         "section": "colors"
-      },
-      {
-        "name": "The Daylight Rule",
-        "body": "There is no dark ground and no dark theme. Ink is a colour for text, frames, buttons and one poster strip, never a page or section background.",
-        "section": "colors"
-      },
-      {
-        "name": "The Five Sizes Rule",
-        "body": "Every text size is one of --t1 to --t5. A new size means a new role, and there isn't one.",
-        "section": "typography"
-      },
-      {
-        "name": "The Signage Case Rule",
-        "body": "Uppercase belongs to painted signage: the board titles, the poster destinations and the ticket heading. Everything else is sentence case.",
-        "section": "typography"
-      },
-      {
-        "name": "The Laid-On Rule",
-        "body": "A surface reads as raised only because it is a filled panel on a contrasting field or photograph. Never use box-shadow, glow, blur or translucent glass.",
-        "section": "elevation"
       }
     ],
     "dos": [
-      "**Do** build each new section as another piece of station material (a sign, a sheet, a poster, a ticket) laid on paper, concrete or a photograph.",
-      "**Do** keep every text pair at AA or better. The measured pairs are ink on paper 16.4, ink on sign 12.6, muted on paper 8.1, sign on muted 6.25 and white on red 6.0.",
-      "**Do** use the five type sizes (--t1 to --t5) and Archivo's width axis: 108 for titles, 112 for headlines and signage, 118 for the wordmark.",
-      "**Do** use real, credited photographs, credit them on the page, embed their provenance, and caption each for what it actually shows rather than as the project's own data.",
-      "**Do** put motion inside prefers-reduced-motion: no-preference and @supports (animation-timeline), and drive it from scroll, so the page without motion is complete and exactly one screen tall in the hero.",
-      "**Do** keep content as Markdown inside thin HTML wrappers, so the .md and .txt variants stay readable.",
-      "**Do** keep the ticket at the end of every page."
+      "Keep text over the sky at 4.5:1 or better, measured on the rendered pixels, not the palette.",
+      "Keep the plain colours behind both skyline pictures readable on their own: they are what a visitor sees until the photo arrives.",
+      "Credit the sky on every page; it is CC BY-SA 4.0, edited, so the edited version has the same licence. Credit project photos on the home page and in their captions.",
+      "Say in the caption when a picture is not the project's own hardware or data.",
+      "Put new icons in `assets/icons/` and hand their URLs to the stylesheet in `skeleton.html`: `style.css` is not interpolated, and pages may not contain SVG or inline styles.",
+      "Size text in rem, so it follows the visitor's own text-size setting; the name, the email address and the phone menu are sized to the window, so that each fits."
     ],
     "donts": [
-      "**Don't** reintroduce a dark ground, a dark theme, gold or any dark-and-gold pairing. The user rejected them.",
-      "**Don't** use red anywhere but the live strip, and never set red text on yellow (4.13:1).",
-      "**Don't** use gradients, apart from the ticket's alpha notch mask, or shadows of any kind.",
-      "**Don't** draw lines other than the board frame, the timetable head rule, the table rules and the perforation (the focus ring and link underlines excepted).",
-      "**Don't** add eyebrows or kickers above headings, or tiny letterspaced uppercase labels.",
-      "**Don't** round corners.",
-      "**Don't** add an oversized footer wordmark, a pulsing status dot or decorative icons.",
-      "**Don't** use monospace for anything but real code.",
-      "**Don't** put svg, script, button or inline styles in pages or templates. The sanitiser strips them, and only skeleton.html is trusted.",
-      "**Don't** add JavaScript beyond the Jammu clock."
+      "No dark theme, no black + gold, no cream.",
+      "No coral text, no gradient text, no all-caps labels.",
+      "No second typeface, no shadows, no card grids, no entrance animations."
     ]
   }
 }

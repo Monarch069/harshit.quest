@@ -13,7 +13,7 @@
         "rule": "design-system-color",
         "value": "#000",
         "createdAt": "2026-12-07T20:39:20.546Z",
-        "reason": "assistant triage: #000 is the opaque stop of the ticket's alpha notch mask, never a rendered colour"
+        "reason": "assistant triage: #000 is the opaque stop of the timeline node's alpha mask, never a rendered colour"
       }
     ]
   }

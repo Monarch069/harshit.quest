@@ -4,128 +4,203 @@ page_title: "Harshit Joshi"
 title: "Harshit Joshi | Mathematics & Computing, IIT Jammu"
 ---
 <section class="hero">
-<div class="hero-stage">
-<div class="hero-photo"><img src="{{asset "assets/photos/jammu-tawi-aerial-1600.webp"}}" srcset="{{asset "assets/photos/jammu-tawi-aerial-800.webp"}} 800w, {{asset "assets/photos/jammu-tawi-aerial-1600.webp"}} 1600w" sizes="100vw" alt="Jammu Tawi railway station seen from the air, July 2024" width="1600" height="1067"></div>
-<p class="live">Open to internships · Jammu <span data-clock>IST</span></p>
-<div class="board">
+<img class="hero-photo" src="{{asset "assets/photos/iit-jammu-dusk.webp"}}" alt="Dusk over the IIT Jammu campus: lit monsoon clouds and the moon above dark trees, wires and street lamps" width="3405" height="1848" fetchpriority="high">
+<div class="hero-text">
 
-<p class="board-hi" lang="hi">हर्षित जोशी</p>
+<p class="hello">Hi there, I'm</p>
 
 # Harshit Joshi
 
-First-year Mathematics and Computing student at IIT Jammu.
+First-year Mathematics and Computing student at IIT Jammu.
 
-<div class="board-actions">
+I look for signals in noisy data, then build the thing and see whether it holds up.
 
-[Email me](mailto:harshit@harshit.quest?subject=Internship) [See projects](#projects)
+<div class="social">
+
+- [Email](mailto:harshit@harshit.quest?subject=Internship)
+- [LinkedIn](https://www.linkedin.com/in/monarch069)
+- [GitHub](https://github.com/Monarch069)
 
 </div>
+
 </div>
+<div class="hero-ground">
+<p class="status"><strong>Open to internships.</strong> It's <span data-clock>IST (UTC+5:30)</span> in Jammu.</p>
+<a class="scroll-cue" href="#about">More about me</a>
 </div>
 </section>
 
-<section class="timetable">
-<div class="sheet">
+<section class="about" id="about">
 
-## Projects
+## About me
 
-Four projects of my own, each running from a method to a result, and three open-source projects I've worked on with Rajdeep Malakar.
+I'm in my first year of a **B.Tech in Mathematics and Computing** at the **Indian Institute of Technology Jammu** (Aug 2026 – May 2030).
 
-### Coursework and Inter-IIT
+I like problems where the method matters as much as the result: picking the right statistical approach, designing an honest evaluation, and building the thing to see whether it holds up. So far that has meant time-series machine learning, signal detection on Chandrayaan-2 data, and a hardware air cleaner for small factories.
 
-| Service | Route: method → result | Runs |
-|---|---|---|
-| [EcoCell Air Cleaner](/projects/ecocell/) | Interviews with small-factory owners → an electrostatic precipitator in a slide-out cassette, tested with PM sensors | Aug 2026 – present |
-| [Sera](/projects/sera/) | ~9.3M second-level market sequences → causal Hold/Long/Short calls from an XGBoost classifier | Sep – Oct 2026 |
-| [CeresAstro](/projects/ceresastro/) | Chandrayaan-2 XSM light curves → 36 candidate solar X-ray bursts in ~100 observed hours | Sep – Oct 2026 |
+</section>
+
+<section class="skills">
+
+## Skills
+
+<div class="skill-list">
+<div class="skill skill-research">
 
 ### Research
 
-| Service | Route: method → result | Runs |
-|---|---|---|
-| [HELIOS-ECHO](/projects/helios-echo/) | Simulated flares, CMEs and planetary radio echoes → one pre-registered test on unseen systems: no better than simple baselines, reproduced exactly | Nov – Dec 2026 |
+Choosing the statistical method, researching time-series features, and designing an evaluation that can say no.
 
-### Open source
+Used in [CeresAstro](/projects/ceresastro/), [Sera](/projects/sera/) and [HELIOS-ECHO](/projects/helios-echo/)
 
-| Project | What it is | My part | When |
-|---|---|---|---|
-| [Knock](/projects/knock/) | Prove you're human with one press on a Wedgie, a small device with a secure chip, checked against World ID and an ENS name | Built it with Rajdeep Malakar | Nov 2026 |
-| [Stillpost](/projects/stillpost/) | End-to-end encrypted letters: a Rust protocol core, a relay that can never read them, and clients for every platform | Security review and testing | Dec 2026 |
-| [Proof402](/projects/proof402/) | Escrow for AI-agent payments, released only when an onchain verifier accepts the proof | Security review and a merged fix | Dec 2026 |
+</div>
+<div class="skill skill-engineering">
+
+### Engineering
+
+Hardware prototyping, design thinking, and bill-of-materials costing, starting from interviews with the people who'd use it.
+
+Used in [EcoCell](/projects/ecocell/)
+
+</div>
+<div class="skill skill-code">
+
+### Code
+
+C and Python, with PyTorch and XGBoost for models. I also review and test open-source code for security.
+
+Models in [HELIOS-ECHO](/projects/helios-echo/) and [Sera](/projects/sera/), security review on [Stillpost](/projects/stillpost/) and [Proof402](/projects/proof402/)
+
+</div>
+</div>
+</section>
+
+<section class="done">
+
+## Things I've done {#projects}
+
+Four projects of my own: EcoCell from a Design Thinking course, Sera and CeresAstro from the Inter-IIT Tech Meet internal selection, and HELIOS-ECHO as personal research. The other three are open source, with Rajdeep Malakar. Newest first.
+
+<div class="timeline">
+<div class="entry entry-plates">
+<div class="entry-text">
+
+<p class="when">Aug 2026 – present</p>
+
+### [EcoCell Air Cleaner](/projects/ecocell/)
+
+I interviewed small-factory owners about why pollution control is hard to adopt, then built an electrostatic precipitator in a slide-out cassette and tested it with PM sensors.
+
+**A 59-item bill of materials, within INR 14,302**
+
+</div>
+<figure><img src="{{asset "assets/photos/precipitator-gdansk.webp"}}" alt="An industrial electrostatic precipitator at a waste incineration plant in Gdańsk" width="960" height="1200" loading="lazy"><figcaption>The full-size version of the idea: an industrial precipitator in Gdańsk.</figcaption></figure>
+</div>
+<div class="entry entry-echo">
+<div class="entry-text">
+
+<p class="when">Nov – Dec 2026</p>
+
+### [HELIOS-ECHO](/projects/helios-echo/)
+
+Can a physics-guided model find planets in the radio echoes of stellar flares? I simulated the star systems, fixed the pass criteria first, and opened the test data once.
+
+**The answer was no, and a from-scratch rerun matched all 37,772 recorded values**
+
+</div>
+<figure><img src="{{asset "assets/photos/helios-echo-cme.webp"}}" alt="A long solar filament erupting from the Sun's edge as a coronal mass ejection" width="864" height="1080" loading="lazy"><figcaption>A real eruption on our Sun, 31 August 2012. The project's data is simulated.</figcaption></figure>
+</div>
+<div class="entry entry-lock entry-site">
+<div class="entry-text">
+
+<p class="when">Dec 2026</p>
+
+### [Proof402](/projects/proof402/)
+
+Open-source escrow for AI-agent payments: the money is released only when an onchain verifier accepts the proof.
+
+**My part: security review and a merged fix**
+
+</div>
+<figure><img src="{{asset "assets/photos/proof402-site.webp"}}" alt="The Proof402 overview dashboard, listing escrow holds on Base Sepolia" width="800" height="1000" loading="lazy"><figcaption>The dashboard at proof402.isworking.dev, on the Base Sepolia testnet.</figcaption></figure>
+</div>
+<div class="entry entry-letter entry-site">
+<div class="entry-text">
+
+<p class="when">Dec 2026</p>
+
+### [Stillpost](/projects/stillpost/)
+
+Open-source encrypted letters: a Rust protocol core, and a relay that holds sealed envelopes it can never read.
+
+**My part: security review and testing**
+
+</div>
+<figure><img src="{{asset "assets/photos/stillpost-site.webp"}}" alt="The Stillpost landing page at stillpost.dev" width="800" height="1000" loading="lazy"><figcaption>The project's site, stillpost.dev.</figcaption></figure>
+</div>
+<div class="entry entry-button entry-site">
+<div class="entry-text">
+
+<p class="when">Nov 2026</p>
+
+### [Knock](/projects/knock/)
+
+Prove you're human with one press on a Wedgie, a small device with a secure chip, checked against World ID and an ENS name. Open source.
+
+**My part: built it with Rajdeep Malakar**
+
+</div>
+<figure><img src="{{asset "assets/photos/knock-site.webp"}}" alt="The Knock console at getknock.dev, showing the steps to set up a Wedgie" width="800" height="1000" loading="lazy"><figcaption>Setting up a Wedgie at getknock.dev.</figcaption></figure>
+</div>
+<div class="entry entry-burst">
+<div class="entry-text">
+
+<p class="when">Sep – Oct 2026</p>
+
+### [CeresAstro](/projects/ceresastro/)
+
+Finding solar X-ray bursts in Chandrayaan-2 light curves with a rolling baseline, a robust noise scale and pulse fits, scored by precision and recall.
+
+**36 candidate bursts in about 100 observed hours**
+
+</div>
+<figure><img src="{{asset "assets/photos/sun-sdo-131.webp"}}" alt="A solar flare imaged by NASA's Solar Dynamics Observatory in the 131 ångström channel" width="864" height="1080" loading="lazy"><figcaption>An X3.2 flare on 14 May 2013, seen by NASA's SDO.</figcaption></figure>
+</div>
+<div class="entry entry-candles">
+<div class="entry-text">
+
+<p class="when">Sep – Oct 2026</p>
+
+### [Sera](/projects/sera/)
+
+Calling Hold, Long or Short on second-level market data using only the past: Kalman and CUSUM features into an XGBoost classifier.
+
+**Trained on about 9.3 million sequences, then scored by a cost-aware backtester**
+
+</div>
+<figure><img src="{{asset "assets/photos/bombay-stock-exchange.webp"}}" alt="The Bombay Stock Exchange building on Dalal Street, Mumbai" width="960" height="1200" loading="lazy"><figcaption>The Bombay Stock Exchange. Sera's own data is anonymised.</figcaption></figure>
+</div>
+<div class="entry entry-start">
+<div class="entry-text">
+
+<p class="when">Aug 2026</p>
+
+### Started at IIT Jammu
+
+B.Tech in Mathematics and Computing.
+
+</div>
+</div>
+</div>
 
 [Every project, in detail](/projects/)
 
-</div>
-</section>
-
-<section class="destinations">
-
-## Destinations
-
-Where each project's problem lives, in real photographs.
-
-<div class="tiles">
-<div class="tile">
-
-<img src="{{asset "assets/photos/sun-sdo-131.webp"}}" alt="A solar flare imaged by NASA's Solar Dynamics Observatory in the 131 ångström channel" width="864" height="1080" loading="lazy">
-
-**The Sun**
-
-via [CeresAstro](/projects/ceresastro/)
-
-An X3.2 flare on 14 May 2013, seen by NASA's SDO. CeresAstro finds bursts like it in Chandrayaan-2 X-ray light curves.
-
-</div>
-<div class="tile">
-
-<img src="{{asset "assets/photos/bombay-stock-exchange.webp"}}" alt="The Bombay Stock Exchange building on Dalal Street, Mumbai" width="960" height="1200" loading="lazy">
-
-**The market**
-
-via [Sera](/projects/sera/)
-
-The Bombay Stock Exchange, Mumbai. Sera predicts Hold, Long or Short from second-level data on two anonymised instruments.
-
-</div>
-<div class="tile">
-
-<img src="{{asset "assets/photos/precipitator-gdansk.webp"}}" alt="An industrial electrostatic precipitator at a waste incineration plant in Gdańsk" width="960" height="1200" loading="lazy">
-
-**Factory air**
-
-via [EcoCell](/projects/ecocell/)
-
-An industrial electrostatic precipitator in Gdańsk. EcoCell packs the same principle into a slide-out cassette for small factories.
-
-</div>
-</div>
-
-</section>
-
-<section class="about">
-<img class="about-bg" src="{{asset "assets/photos/iit-jammu-monsoon.webp"}}" alt="Monsoon sky over the IIT Jammu campus" width="1600" height="900" loading="lazy">
-<div class="letter">
-
-## About
-
-Hi, I'm Harshit. I'm a first-year **B.Tech in Mathematics and Computing** student at the **Indian Institute of Technology Jammu** (Aug 2026 – May 2030).
-
-I like problems where the method matters as much as the result: picking the right statistical approach, designing an honest evaluation, and building the thing to see whether it holds up.
-
-So far that has meant time-series machine learning, signal detection on Chandrayaan-2 data, and a hardware air cleaner for small factories.
-
-I write C and Python. On the research side: statistical method selection, time-series feature research and evaluation design. On the engineering side: hardware prototyping, design thinking and bill-of-materials costing.
-
-**Harshit Joshi**
-B.Tech Mathematics and Computing, IIT Jammu
-
-</div>
 </section>
 
 {{include "partials/contact"}}
 
-<section class="closing">
+<section class="credits">
 
-Photographs: [Jammu Tawi station from the air](https://commons.wikimedia.org/w/index.php?curid=150846253) by Timothy A. Gonsalves, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Solar flare, 14 May 2013](https://commons.wikimedia.org/wiki/File:X3.2_Solar_flare_on_2013-05-14_at_four_wavelengths.jpg) by NASA/SDO, public domain. [Bombay Stock Exchange](https://commons.wikimedia.org/w/index.php?curid=168270506) by Jishnu12684, CC0. [Electrostatic precipitator in Gdańsk](https://commons.wikimedia.org/wiki/File:Electrostatic_precipitator_in_Gdansk.jpg) by LukaszKatlewa, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). [Monsoon at IIT Jammu](https://commons.wikimedia.org/wiki/File:Raining_iit_jammu.jpg) by Dayal Godara, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). The flare, exchange and precipitator photos are cropped.
+Project photographs: [Electrostatic precipitator in Gdańsk](https://commons.wikimedia.org/wiki/File:Electrostatic_precipitator_in_Gdansk.jpg) by LukaszKatlewa, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Magnificent CME Erupts on the Sun](https://commons.wikimedia.org/wiki/File:Magnificent_CME_Erupts_on_the_Sun_-_August_31.jpg) by NASA Goddard Space Flight Center, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Solar flare, 14 May 2013](https://commons.wikimedia.org/wiki/File:X3.2_Solar_flare_on_2013-05-14_at_four_wavelengths.jpg) by NASA/SDO, public domain. [Bombay Stock Exchange](https://commons.wikimedia.org/w/index.php?curid=168270506) by Jishnu12684, CC0. All four are cropped.
 
 </section>

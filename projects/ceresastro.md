@@ -8,7 +8,7 @@ photo_caption: 'An X3.2 flare on 14 May 2013, seen by NASA''s SDO at 131 Å. Not
 ---
 {{extend "pages/post"}}
 
-*Statistical signal detection, Chandrayaan-2 data* · Inter-IIT Tech Meet internal selection (a past Inter-IIT problem) · Sep – Oct 2026
+*Statistical signal detection, Chandrayaan-2 data* · Inter-IIT Tech Meet internal selection (a past Inter-IIT problem) · Sep – Oct 2026
 
 ## Method
 

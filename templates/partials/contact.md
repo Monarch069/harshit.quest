@@ -1,24 +1,21 @@
-<section class="ticket-wrap" aria-labelledby="contact">
-<div class="ticket">
-<div class="ticket-main">
+<section class="contact">
 
-## Enquiry {#contact}
+## Say hello {#contact}
 
-<p class="ticket-hi" lang="hi">पूछताछ</p>
+I'm open to internships. Write to me and I'll reply from Jammu, where it's <span data-clock>IST, UTC+5:30</span>.
 
-Open to internships. Write to me and I'll reply from Jammu.
+[harshit@harshit.quest](mailto:harshit@harshit.quest?subject=Internship)
 
-</div>
-<div class="ticket-stub">
+<div class="social">
 
-[harshit@harshit.quest](mailto:harshit@harshit.quest)
-
-[LinkedIn](https://www.linkedin.com/in/monarch069) · [GitHub](https://github.com/Monarch069)
-
-Local time in Jammu: <span data-clock>IST, UTC+5:30</span>. Thanks for stopping by!
-
-[Write to me](mailto:harshit@harshit.quest?subject=Internship)
+- [LinkedIn](https://www.linkedin.com/in/monarch069)
+- [GitHub](https://github.com/Monarch069)
 
 </div>
-</div>
+</section>
+
+<section class="credits">
+
+The sky and skyline are from [Raining iit jammu](https://commons.wikimedia.org/wiki/File:Raining_iit_jammu.jpg) by Dayal Godara, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). I cropped it, lightened some of the cloud, redrew the ground as a silhouette and lit the street lamps; my version has the same licence.
+
 </section>

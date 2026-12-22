@@ -8,7 +8,7 @@ photo_caption: 'The Bombay Stock Exchange, Mumbai. Sera worked on anonymised sec
 ---
 {{extend "pages/post"}}
 
-*Time-series machine learning for trading* · Inter-IIT Tech Meet internal selection (a past Inter-IIT problem) · Sep – Oct 2026
+*Time-series machine learning for trading* · Inter-IIT Tech Meet internal selection (a past Inter-IIT problem) · Sep – Oct 2026
 
 ## Framing
 

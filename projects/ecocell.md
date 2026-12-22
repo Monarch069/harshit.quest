@@ -8,7 +8,7 @@ photo_caption: 'An industrial electrostatic precipitator in Gdańsk, the princip
 ---
 {{extend "pages/post"}}
 
-*Electrostatic precipitator, PM sensors* · Design Thinking course project, IIT Jammu · Aug 2026 – present
+*Electrostatic precipitator, PM sensors* · Design Thinking course project, IIT Jammu · Aug 2026 – present
 
 ## The problem
 
@@ -22,7 +22,7 @@ An electrostatic precipitator (ESP) packaged as a **slide-out cassette**. It hol
 
 I built the prototype and tested it with controlled smoke. Air passes through this chain:
 
-> pre-filter → pre-separator → flow straightener → **ESP cassette** → activated carbon → fine filter → 12 V blower
+> pre-filter → pre-separator → flow straightener → **ESP cassette** → activated carbon → fine filter → 12 V blower
 
 PM sensors at the inlet and outlet were compared across blower speeds.
 

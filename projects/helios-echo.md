@@ -8,7 +8,7 @@ photo_caption: 'A filament erupting as a coronal mass ejection on 31 August 2012
 ---
 {{extend "pages/post"}}
 
-*Physics-guided machine learning, simulated radio data* · Personal research project · Python and PyTorch · Nov – Dec 2026
+*Physics-guided machine learning, simulated radio data* · Personal research project · Python and PyTorch · Nov – Dec 2026
 
 ## The question
 

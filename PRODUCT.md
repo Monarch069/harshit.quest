@@ -31,8 +31,9 @@ Method over hype: each project is described by the method chosen and how it was 
 ## Brand Commitments
 
 - The Stitch-based design (Dec 2026) was withdrawn by the user ("remove this ugly design"); its look is an anti-reference, not a constraint.
-- The site is light. The user rejected dark + gold on 2026-12-08, so there is no dark theme.
-- Status line: "Open to internships", shown on the hero's red live strip with the Jammu time.
+- The railway-station theme that followed was replaced on 2026-12-22. The user asked for a redesign based on izzydoesizzy/resumetemplate and picked "Dusk" from three versions. See DESIGN.md.
+- The page is light, with one dusk-violet section at the end. The user rejected dark + gold on 2026-12-08, so there is no dark theme.
+- Status line: "Open to internships", shown on the dark ground at the foot of the hero with the Jammu time.
 
 ## Evidence on Hand
 
